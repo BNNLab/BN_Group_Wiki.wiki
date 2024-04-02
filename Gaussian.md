@@ -62,8 +62,7 @@ To submit multiple jobs (this would submit every .sh file in the folder):
 Or for submitting jobs in subfolders: 
 
 ```find . -type f -name "*.sh" -exec dos2unix {​​}​​ \;
-find . -type f -name "*.sh" -exec qsub {​​}​​ \;
-```
+find . -type f -name "*.sh" -exec qsub {​​}​​ \;```
 
 To check on the status of the job: 
 
