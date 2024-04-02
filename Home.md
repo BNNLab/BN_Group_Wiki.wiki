@@ -12,3 +12,4 @@ List of important pages:
 * [[IT and software]]
 * [[Coding]]
 * [[Cheminformatics]]
+* [[Linux workstation]]
