@@ -109,42 +109,40 @@ A full explanation of the different values for each input and more complex input
 
 == 4. Tips and Tricks for Organometallics in Gaussian09 ==
 
-These are some tips for the geometry optimization of transition metal complexes taken from the ORCA input library. 
+These are some tips for the geometry optimization of transition metal complexes taken from the [https://sites.google.com/site/orcainputlibrary/home ORCA input library]. 
 
-  
+==== Functionals and methods: ====
 
-Functionals and methods: 
+* Use a dispersion correction, like Grimme’s DFT-D3(BJ) method which includes dispersion in DFT calculations free of charge. Grimme's DFT-D3(BJ) method is very robust, is crucial for reliably describing noncovalent interaction dominated potential energy surfaces and dispersion becomes more and more important as the molecule grows larger in size. 
 
-Use a dispersion correction, like Grimme’s DFT-D3(BJ) method which includes dispersion in DFT calculations free of charge. Grimme's DFT-D3(BJ) method is very robust, is crucial for reliably describing noncovalent interaction dominated potential energy surfaces and dispersion becomes more and more important as the molecule grows larger in size. 
+* For systems with heavy atoms, the default grid settings are no longer applicable and can result in considerable geometrical errors. A too small grid can sometimes even slow down geometry optimizations or even prevent one from ever reaching the minimum. Using a larger than default grid often speeds up the geometry optimization as fewer optimization steps are needed. 
 
-For systems with heavy atoms, the default grid settings are no longer applicable and can result in considerable geometrical errors. A too small grid can sometimes even slow down geometry optimizations or even prevent one from ever reaching the minimum. Using a larger than default grid often speeds up the geometry optimization as fewer optimization steps are needed. 
+* For transition metal compounds things are bit different compared to organic molecules. BP86 and TPSS/TPSSh functionals show excellent performance for first-row transition metal geometries while PBE0 is recommended as you go down the periodic table, while single-point calculations with hybrid functionals (such as TPSSh, B3LYP or PBE0) can give more reliable energies or molecular properties of transition metal compounds. Unfortunately, performance is very system-dependent and DFT functionals often fail to describe the static correlation present in open-shell transition metal compounds. The covalency of metal-ligand or even metal-metal bonds is strongly affected by the amount of Hartree-Fock exchange in the functional. GGA functionals may overestimate the covalency of bonds while hybrid functionals with HF exchange of say, 30% or higher, will give too ionic bonds. Metal-metal bonds are often better described by GGA functionals than hybrid functionals. 
 
-For transition metal compounds things are bit different compared to organic molecules. BP86 and TPSS/TPSSh functionals show excellent performance for first-row transition metal geometries while PBE0 is recommended as you go down the periodic table, while single-point calculations with hybrid functionals (such as TPSSh, B3LYP or PBE0) can give more reliable energies or molecular properties of transition metal compounds. Unfortunately, performance is very system-dependent and DFT functionals often fail to describe the static correlation present in open-shell transition metal compounds. The covalency of metal-ligand or even metal-metal bonds is strongly affected by the amount of Hartree-Fock exchange in the functional. GGA functionals may overestimate the covalency of bonds while hybrid functionals with HF exchange of say, 30% or higher, will give too ionic bonds. Metal-metal bonds are often better described by GGA functionals than hybrid functionals. 
+* Minnesota functionals such as M06-L, M06 and M06-2X are known to be more sensitive to the integration grid than other functionals. In Gaussian the use of an Ultrafine grid is recommended. 
 
-Minnesota functionals such as M06-L, M06 and M06-2X are known to be more sensitive to the integration grid than other functionals. In Gaussian the use of an Ultrafine grid is recommended. 
+==== Use of ECP ====
 
-Use of ECP: 
+* If your molecule does not contain elements heavier than Kr, (1st row TMs) then you typically should not use an ECP, especially if there is only 1 heavy atom present like many TM complexes. Stick with an all-electron approach so as not to not sacrifice accuracy for marginal speed-up. 
 
-If your molecule does not contain elements heavier than Kr, (1st row TMs) then you typically should not use an ECP, especially if there is only 1 heavy atom present like many TM complexes. Stick with an all-electron approach so as not to not sacrifice accuracy for marginal speed-up. 
+* LANL2DZ and SDD basis-set ECP combinations for 1st TM row atoms are NOT recommended due to their bad accuracy, non-relativistic/relativistic all-electron calculations are much better. 
 
-LANL2DZ and SDD basis-set ECP combinations for 1st TM row atoms are NOT recommended due to their bad accuracy, non-relativistic/relativistic all-electron calculations are much better. 
+==== Basis sets ====
 
-Basis sets: 
+* Use the largest basis set you can afford to use for your computational project without straining resources unnecessarily or do a basis set convergence study. 
 
-Use the largest basis set you can afford to use for your computational project without straining resources unnecessarily or do a basis set convergence study. 
+* '''Rule of thumb''': Energies and geometries are usually fairly converged at the DFT level when using a balanced polarized triple-zeta basis set (such as def2-TZVP) while MP2 and other post-HF (wavefunction theory) methods converge slower w.r.t. the basis set. Special basis sets and/or uncontracted basis sets may be required for some molecular properties: chemical shifts, spin-spin couplings, electric field gradients, hyperfine couplings etc 
 
-Rule of thumb: Energies and geometries are usually fairly converged at the DFT level when using a balanced polarized triple-zeta basis set (such as def2-TZVP) while MP2 and other post-HF (wavefunction theory) methods converge slower w.r.t. the basis set. Special basis sets and/or uncontracted basis sets may be required for some molecular properties: chemical shifts, spin-spin couplings, electric field gradients, hyperfine couplings etc 
+* For transition metal systems, a triple-zeta basis set on the metal is usually a minimum requirement and one should certainly aim for triple-zeta quality geometries in general for all elements (for really bulky organic ligands, this may not be necessary). Geometry optimizations with a quadruple-zeta basis set is almost never required (usually practically identical to triple-zeta geometries). 
 
-For transition metal systems, a triple-zeta basis set on the metal is usually a minimum requirement and one should certainly aim for triple-zeta quality geometries in general for all elements (for really bulky organic ligands, this may not be necessary). Geometry optimizations with a quadruple-zeta basis set is almost never required (usually practically identical to triple-zeta geometries). 
+* Try to stick with one family of basis sets that is available for all the elements of your system. Mixing and matching basis sets from different families can lead to problems (and looks messy). [http://dx.doi.org/10.1039/B508541A The Ahlrichs def2 basis set family] which covers most of the periodic table can be recommended for DFT calculations. This family of basis set is more reliable than the older Ahlrichs family (called XVP or def-XVP in the literature, where X can be S, TZ, QZ) or the split-valence Pople basis sets (6-31G, 6-311G etc.) for DFT calculations. 
 
-Try to stick with one family of basis sets that is available for all the elements of your system. Mixing and matching basis sets from different families can lead to problems (and looks messy). The Ahlrichs def2 basis set family which covers most of the periodic table can be recommended for DFT calculations. This family of basis set is more reliable than the older Ahlrichs family (called XVP or def-XVP in the literature, where X can be S, TZ, QZ) or the split-valence Pople basis sets (6-31G, 6-311G etc.) for DFT calculations. 
+* If your molecule contains an element heavier than Kr (i.e. second TM row etc.) then it is recommended to use either a relativistic approximation or to replace the core electrons of that element with an effective core potential. 
 
-If your molecule contains an element heavier than Kr (i.e. second TM row etc.) then it is recommended to use either a relativistic approximation or to replace the core electrons of that element with an effective core potential. 
+* A list of recommendations for basis sets can be seen [https://sites.google.com/site/orcainputlibrary/basis-sets here]. 
 
-A list of recommendations for basis sets can be seen here. 
+* Using a diffuse basis set is recommended for anions, large soft molecular systems and very electronegative elements (eg. 6-31+G(d,p), aug-cc-pVTZ). 
 
-Using a diffuse basis set is recommended for anions, large soft molecular systems and very electronegative elements (eg. 6-31+G(d,p), aug-cc-pVTZ). 
-
-Polarisation functions are also recommended for describing bonding between ligand atoms and the metal. Using * or (d) for ligand-metal interactions and ** or (d,p) for metal-hydrogen interactions (agnostic). This accounts for orbital asymmetry and charge polarisation within the bond. 
+* Polarisation functions are also recommended for describing bonding between ligand atoms and the metal. Using * or (d) for ligand-metal interactions and ** or (d,p) for metal-hydrogen interactions (agnostic). This accounts for orbital asymmetry and charge polarisation within the bond. 
 
 Finally the most important thing to consider is the Accuracy-Time cost of your method. For large data sets long optimizations may not be optimal. Whereas for singular structures accuracy may be more important. 
