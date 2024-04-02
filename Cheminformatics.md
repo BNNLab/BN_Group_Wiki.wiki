@@ -31,5 +31,4 @@ conda install -c conda-forge nb_conda_kernels
 conda install -c rdkit rdkit
 conda deactivate ```
 
-
 The additional commands install jupyter notebook with the environment on your computer. 
