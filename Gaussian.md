@@ -88,19 +88,13 @@ Custom D3 dispersion settings:
 
 When using D3 parameters not already included in G09, the values have to be specified in the .sh file using: 
 
-'export GAUSS_DFTD3_<param>=value * 1,000,000'
+`export GAUSS_DFTD3_<param>=value * 1,000,000`
 
 for example for TPSSh S8 = 2.2382: 
 
-  
-
-export GAUSS_DFTD3_S8=2238200, a full example can be seen [here](https://leeds365.sharepoint.com/sites/TEAM-BNGroup/Shared%20Documents/General/Gaussian%2009/AKEFOL_TPSShD3.sh). 
-
-  
+`export GAUSS_DFTD3_S8=2238200`, a full example can be seen [here](https://leeds365.sharepoint.com/sites/TEAM-BNGroup/Shared%20Documents/General/Gaussian%2009/AKEFOL_TPSShD3.sh). 
 
 Electronic States in frequency outputs: 
-
-  
 
 Singlet = 1-A 
 
@@ -118,14 +112,12 @@ https://gaussian.com/newzmat/
 
 You can get the last structure in a .chk file thus: 
 
-module add gaussian 
+```module add gaussian 
 
-newzmat -ichk -oxyz FILE.chk FILE.xyz 
-
-  
+newzmat -ichk -oxyz FILE.chk FILE.xyz```
 
 You can get the nth structure in a .chk file thus: 
 
-module add gaussian 
+```module add gaussian 
 
-newzmat -ichk -oxyz -ngeom n FILE.chk FILE.xyz
+newzmat -ichk -oxyz -ngeom n FILE.chk FILE.xyz```
