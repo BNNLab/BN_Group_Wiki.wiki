@@ -75,3 +75,57 @@ To count the number of queued job for an user:
 To terminate the job: 
 
 `qdel job_id`
+
+# 4. Notes on the use of Gaussian 09 
+
+Using the OptX functional (eg. OV5LYP) with custom scaling values is bugged in Gaussian 09 Rev D.01 and an older software version is required. 
+
+When using the LANL2DZ basis set always use ECP, otherwise the structure will collapse 
+
+G09 uses the fine grid as default, G16 uses the ultrafine grid. 
+
+Custom D3 dispersion settings: 
+
+When using D3 parameters not already included in G09, the values have to be specified in the .sh file using: 
+
+'export GAUSS_DFTD3_<param>=value * 1,000,000'
+
+for example for TPSSh S8 = 2.2382: 
+
+  
+
+export GAUSS_DFTD3_S8=2238200, a full example can be seen [here](https://leeds365.sharepoint.com/sites/TEAM-BNGroup/Shared%20Documents/General/Gaussian%2009/AKEFOL_TPSShD3.sh). 
+
+  
+
+Electronic States in frequency outputs: 
+
+  
+
+Singlet = 1-A 
+
+Diradical triplet = 3-SGG 
+
+Triplet = 3-A 
+
+Newzmat 
+
+Newzmat is a tool installed along Gaussian to manipulate Gaussian files 
+
+https://gaussian.com/newzmat/ 
+
+  
+
+You can get the last structure in a .chk file thus: 
+
+module add gaussian 
+
+newzmat -ichk -oxyz FILE.chk FILE.xyz 
+
+  
+
+You can get the nth structure in a .chk file thus: 
+
+module add gaussian 
+
+newzmat -ichk -oxyz -ngeom n FILE.chk FILE.xyz
