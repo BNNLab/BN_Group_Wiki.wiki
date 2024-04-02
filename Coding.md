@@ -55,3 +55,12 @@ More in-depth documentation can be seen [here](https://docs.conda.io/projects/co
 * **scikit-learn**: core machine learning package 
 
 * **scipy**: core package for scientific analysis
+
+## How to use matplotlib 
+
+https://matplotlib.org/3.1.1/api/ 
+
+
+Guide using Jupyter Notebook: 
+
+Click [here](https://leeds365.sharepoint.com/sites/TEAM-BNGroup/Shared%20Documents/Machine%20learning%20and%20cheminformatics/How%20to%20use%20matplotlib.ipynb).
