@@ -24,8 +24,8 @@ The main reason why the majority of people still use Windows is because they nee
 
 {| class="wikitable"
 |-
-|Windows software
-|Linux counterpart
+|'''Windows software'''
+|'''Linux counterpart'''
 |-
 |Mail/Calendar
 |Evolution/Thunderbird, or just plain web-browser
