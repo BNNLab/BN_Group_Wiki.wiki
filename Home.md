@@ -16,5 +16,5 @@ List of important pages:
 * [[Linux workstation]]
 * [[ARC]]
 * Molecular modelling
-** [[Gaussian]]
-** [[xTB and CREST]]
+  * [[Gaussian]]
+  * [[xTB and CREST]]
