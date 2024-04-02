@@ -39,7 +39,7 @@ Below is an overview of the inputs used in a molSimplify input file.
 | -name 
 |"name" 
 |Name of the file 
-| -
+|-
 | -core 
 |copper 
 |Core of the complex, metal or more complex structure 
