@@ -1,6 +1,14 @@
-# 1. MS 
+# 1. NMR
 
-# 2. HPLC 
+## Access 
 
-# 3. GC 
+## Software 
+
+## Storage 
+
+# 2. MS 
+
+# 3. HPLC 
+
+# 4. GC 
 
