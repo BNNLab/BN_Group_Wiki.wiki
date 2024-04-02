@@ -5,8 +5,8 @@ This comparison is for thesis/report only. For short documents, unless you are a
 {| class="wikitable"
 |+Comparison between writing tools
 |-
-|LaTeX/TeXmaker
-|MS Word/LibreOffice
+|'''LaTeX/TeXmaker'''
+|'''MS Word/LibreOffice'''
 |-
 |Produces beautiful and professional pdf's as output
 |Produces .docx files and reasonable pdf files. 
@@ -47,11 +47,11 @@ This comparison is for thesis/report only. For short documents, unless you are a
 
 To write your thesis/report, you'll need 3 main tools: 
 
-A suitable text editor: MS Word/LibreOffice or Overleaf account or TeXmaker 
+* A suitable text editor: MS Word/LibreOffice or Overleaf account or TeXmaker 
 
-A chemical structure editor: ChemDraw or Marvin Sketch/GChemPaint 
+* A chemical structure editor: ChemDraw or Marvin Sketch/GChemPaint 
 
-A reference manager: Endnote or Mendeley or BibTeX 
+* A reference manager: Endnote or Mendeley or BibTeX 
 
 The office support through the university is mainly for MS Word+ChemDraw+Endnote in either Windows or Mac. These are all available for free through the IT Shop. Training course on thesis writing will be based on these tools. 
 
