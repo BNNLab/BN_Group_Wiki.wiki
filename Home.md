@@ -13,3 +13,4 @@ List of important pages:
 * [[Coding]]
 * [[Cheminformatics]]
 * [[Linux workstation]]
+* [[ARC]]
