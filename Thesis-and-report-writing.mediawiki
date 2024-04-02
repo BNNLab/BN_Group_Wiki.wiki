@@ -1,4 +1,4 @@
-# 1. LaTeX vs MS Word/LibreOffice
+== 1. LaTeX vs MS Word/LibreOffice ==
 
 This comparison is for thesis/report only. For short documents, unless you are a veteran LaTeX user with readily suitable templates, LibreOffice Writer and MS Word are faster to work with. Anyone using Linux can still access MS Word in their outlook.office.com account. 
 
@@ -43,7 +43,7 @@ This comparison is for thesis/report only. For short documents, unless you are a
 |}
 
 
-# 2. Software and tools 
+== 2. Software and tools ==
 
 To write your thesis/report, you'll need 3 main tools: 
 
