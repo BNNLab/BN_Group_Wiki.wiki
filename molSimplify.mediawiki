@@ -1,0 +1,27 @@
+== 1. Introduction to molSimplify ==
+
+molSimplify is an open source toolkit for the automated, first-principles screening and discovery of new inorganic molecules and intermolecular complexes. molSimplify is developed by the Kulik Group in the Department of Chemical Engineering at MIT. The software can generate a variety of coordination complexes of metals coordinated by ligands in a mono- or multi-dentate fashion. The code can build a coordination complex directly from a central atom or functionalize a more complex structure (e.g. a porphyrin or other metal-ligand complex) by including additional ligands or replacing existing ones. molSimplify also generates inter-molecular complexes for evaluating binding interactions and generating candidate reactants and intermediates for catalyst reaction mechanism screening. 
+
+== 2. Installation ==
+
+The recommended installation method for molSimplify is using Conda. molSimplify requires a Python 2.7 environment to run correctly (see Python section for setup) and can be installed with: 
+
+`conda install -c hjkgroup molSimplify`
+
+To use the machine learning features included with molSimplify, Tensorflow is required, but is only supported for python 2.7 on Linux. Therefore Linux is recommended over windows for using molSimplify. 
+
+molSimplify can also be installed from source using github: 
+
+Download the source code [https://github.com/hjkgrp/molSimplify here] then run: 
+
+`sudo python setup.py install`
+
+from the download directory in an active conda environment to install. However the dependencies must be installed manually. 
+
+== 3. Usage guide ==
+
+The GUI is the easiest way to use molSimplify and can be accessed by activating the conda environment and typing 'molsimplify' to load the GUI. For an in depth guide to the GUI see the User-Guide. 
+
+For large data sets or automation it is recommended to use input files and the command line. Input files can be generated from Python code and then run in a loop to increase efficiency. 
+
+Below is an overview of the inputs used in a molSimplify input file. 
