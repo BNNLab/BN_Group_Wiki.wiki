@@ -18,3 +18,4 @@ List of important pages:
 * Molecular modelling
   * [[Gaussian]]
   * [[xTB and CREST]]
+  * [[TD-DFT]]
