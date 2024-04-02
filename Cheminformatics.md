@@ -22,7 +22,7 @@ Perform a CSD search as usual. Make sure the structures you want to export are t
 
 # 4. RDKit 
 
-The latest version of Anaconda install Python 3.8, which doesn't have a compatible rdkit version through 'conda isntall -c rdkit rdkit' yet. Instead, you should install it with: 
+The latest version of Anaconda install Python 3.8, which doesn't have a compatible rdkit version through 'conda isntall -c rdkit rdkit' yet. Instead, you should install it with the commands below. The additional commands install jupyter notebook with the environment on your computer. 
 
 ```conda create --name rdkit-env python=3.6
 conda activate rdkit-env
@@ -31,4 +31,3 @@ conda install -c conda-forge nb_conda_kernels
 conda install -c rdkit rdkit
 conda deactivate```
 
-The additional commands install jupyter notebook with the environment on your computer. 
