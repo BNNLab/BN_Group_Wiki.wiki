@@ -102,22 +102,22 @@ Diradical triplet = 3-SGG
 
 Triplet = 3-A 
 
-Newzmat 
+## Newzmat 
 
 Newzmat is a tool installed along Gaussian to manipulate Gaussian files 
 
 https://gaussian.com/newzmat/ 
 
-  
-
 You can get the last structure in a .chk file thus: 
 
 ```module add gaussian 
 
-newzmat -ichk -oxyz FILE.chk FILE.xyz```
+newzmat -ichk -oxyz FILE.chk FILE.xyz
+```
 
 You can get the nth structure in a .chk file thus: 
 
 ```module add gaussian 
 
-newzmat -ichk -oxyz -ngeom n FILE.chk FILE.xyz```
+newzmat -ichk -oxyz -ngeom n FILE.chk FILE.xyz
+```
