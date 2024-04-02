@@ -14,3 +14,4 @@ List of important pages:
 * [[Cheminformatics]]
 * [[Linux workstation]]
 * [[ARC]]
+* [[Gaussian]]
