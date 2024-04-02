@@ -31,3 +31,4 @@ conda install -c conda-forge nb_conda_kernels
 conda install -c rdkit rdkit
 conda deactivate
 ```
+testing
