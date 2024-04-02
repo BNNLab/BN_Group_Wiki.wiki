@@ -16,7 +16,7 @@ molSimplify can also be installed from source using github:
 
 Download the source code [https://github.com/hjkgrp/molSimplify here] then run: 
 
-`sudo python setup.py install`
+<pre>sudo python setup.py install</pre>
 
 from the download directory in an active conda environment to install. However the dependencies must be installed manually. 
 
