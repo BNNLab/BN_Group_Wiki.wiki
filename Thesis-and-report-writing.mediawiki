@@ -38,7 +38,7 @@ This comparison is for thesis/report only. For short documents, unless you are a
 |Most collaborators don't use LaTeX, so pdf of joint document drafts. Less important now that standard pdf viewers allow comments and annotations
 |Most collaborators use MS Word, so .docx of joint document drafts
 |-
-|Available online via Overleaf.com, letting you access and edit your documents from any computer with internet
+|Available online via [http://www.overleaf.com Overleaf.com], letting you access and edit your documents from any computer with internet
 |Available online vis OneDrive/Office 365, letting you access and edit your documents from any computer with internet
 |}
 
@@ -59,4 +59,4 @@ For those using Linux, the combination is TeXmaker+Marvin Sketch/GChemPaint+BibT
 
 The TeXmaker+Marvin Sketch/GChemPaint+BibTeX combination is also feasible in Windows and Mac. In that case, it's a personal choice between MS Word and TeXmaker. Either combination will work, but there are pros and cons to each, which are listed in the section below. Whatever you choose, pick one combination and master those tools so they won't be a distraction for your final thesis. 
 
-Overleaf if a very powerful writing tool which is completely web-based. All the technical issues of Latex are handled automatically behind the scenes,and one only need to find the correct template before cracking on with the content. It is advisable to not use high-res images with Overleaf, as they can significantly slow down the compiling process.
+[http://www.overleaf.com Overleaf] if a very powerful writing tool which is completely web-based. All the technical issues of Latex are handled automatically behind the scenes,and one only need to find the correct template before cracking on with the content. It is advisable to not use high-res images with Overleaf, as they can significantly slow down the compiling process.
