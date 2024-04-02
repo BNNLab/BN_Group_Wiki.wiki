@@ -10,6 +10,7 @@ List of important pages:
 * [[Analytical tools]]
 * [[Calibration]]
 * [[IT and software]]
+* [[Thesis and report writing]]
 * [[Coding]]
 * [[Cheminformatics]]
 * [[Linux workstation]]
