@@ -110,12 +110,14 @@ https://gaussian.com/newzmat/
 
 You can get the last structure in a .chk file thus: 
 
-```module add gaussian
+```
+module add gaussian
 newzmat -ichk -oxyz FILE.chk FILE.xyz
 ```
 
 You can get the nth structure in a .chk file thus: 
 
-```module add gaussian
+```
+module add gaussian
 newzmat -ichk -oxyz -ngeom n FILE.chk FILE.xyz
 ```
