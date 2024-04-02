@@ -7,3 +7,4 @@ List of important pages:
 * [[Equipment]]
 * [[Data storage]]
 * [[Booking pages]]
+* [[Calibration]]
