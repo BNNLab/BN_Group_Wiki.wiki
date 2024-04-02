@@ -10,4 +10,5 @@ List of important pages:
 * [[Analytical tools]]
 * [[Calibration]]
 * [[IT and software]]
+* [[Coding]]
 * [[Cheminformatics]]
