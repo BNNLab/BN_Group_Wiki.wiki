@@ -1,0 +1,150 @@
+== 1. Introduction to molSimplify ==
+
+molSimplify is an open source toolkit for the automated, first-principles screening and discovery of new inorganic molecules and intermolecular complexes. molSimplify is developed by the Kulik Group in the Department of Chemical Engineering at MIT. The software can generate a variety of coordination complexes of metals coordinated by ligands in a mono- or multi-dentate fashion. The code can build a coordination complex directly from a central atom or functionalize a more complex structure (e.g. a porphyrin or other metal-ligand complex) by including additional ligands or replacing existing ones. molSimplify also generates inter-molecular complexes for evaluating binding interactions and generating candidate reactants and intermediates for catalyst reaction mechanism screening. 
+
+== 2. Installation ==
+
+The recommended installation method for molSimplify is using Conda. molSimplify requires a Python 2.7 environment to run correctly (see Python section for setup) and can be installed with: 
+
+‎<pre> conda install -c hjkgroup molSimplify </pre>
+
+To use the machine learning features included with molSimplify, Tensorflow is required, but is only supported for python 2.7 on Linux. Therefore Linux is recommended over windows for using molSimplify. 
+
+molSimplify can also be installed from source using github: 
+
+Download the source code [https://github.com/hjkgrp/molSimplify here] then run: 
+
+<pre>sudo python setup.py install</pre>
+
+from the download directory in an active conda environment to install. However the dependencies must be installed manually. 
+
+== 3. Usage guide ==
+
+The GUI is the easiest way to use molSimplify and can be accessed by activating the conda environment and typing 'molsimplify' to load the GUI. For an in depth guide to the GUI see the User-Guide. 
+
+For large data sets or automation it is recommended to use input files and the command line. Input files can be generated from Python code and then run in a loop to increase efficiency. 
+
+Below is an overview of the inputs used in a molSimplify input file. 
+
+{| class="wikitable"
+|-
+|Input 
+|Value 
+|Description 
+|-
+| -rundir  
+|"directory" 
+|Directory where the structure will be generated 
+|-
+| -name 
+|"name" 
+|Name of the file 
+|-
+| -core 
+|copper 
+|Core of the complex, metal or more complex structure 
+|-
+| -oxstate 
+|I 
+|Oxidation state of the metal
+|-
+| -coord 
+|3 
+|Coordination number of the metal 
+|-
+| -geometry 
+|tpl 
+|Complex geometry (eg. trigonal planar) 
+|-
+| -lig 
+|C1CCN2C[C@@H]3C[C@@H](CN4CCCC[C@H]34)[C@@H]2C1,C1CCNCC1 
+|Ligands, separated by commas. Can be a SMILES code, xyz or mol file. 
+|-
+| -ligooc 
+|1, 1 
+|Number of each ligand, separated by commas 
+|-
+| -smicat 
+|[4, 12], [4] 
+|Coordinating atoms in SMILES string enclosed in square brackets and separated by a comma for each ligand 
+|-
+| -spin 
+|1 
+|Spin multiplicity of the complex 
+|-
+| -ff 
+|UFF 
+|Force field used in structure optimization 
+|-
+| -ffoption 
+|ba 
+|Force field options, before (b), after (a), before and after (ba) addition to metal 
+|-
+| -keepHs 
+|auto,false 
+|Keep/remove hydrogen atoms on coordinating atoms. Auto uses rules, True removes all Hs. False removes no Hs. 
+|-
+| -ligalign 
+|1 
+|Uses smart alignment to add ligands to the structure based on steric bulk (1-true, 0-false) 
+|-
+| -MLbonds 
+|2.0 
+|Fix metal-ligand bond length (eg. 2.0 angstroms) 
+|-
+| -skipANN 
+|True 
+|Skip using machine learning bond length prediction. Only available for certain metals and geometries. 
+|}
+
+[https://leeds365.sharepoint.com/sites/TEAM-BNGroup/Shared%20Documents/General/Gaussian%2009/(-)-sparteine1.txt Here] is an example input file for a copper(I) trigonal planar complex with one bidentate and one monodentate ligand from SMILES using fixed bond lengths. 
+
+Input files are then run using: 
+
+<pre>molsimplify -i "input_file"</pre>
+
+Custom deprotonation rules for keepHs can be set by altering a line in the globalvars.py file in the source files by either adding or removing SMILES patterns.  
+
+A full explanation of the different values for each input and more complex input values can be seen in the user guide (see above). For a more detailed explanation of the features included in molSimplify see the Home Page. 
+
+== 4. Tips and Tricks for Organometallics in Gaussian09 ==
+
+These are some tips for the geometry optimization of transition metal complexes taken from the ORCA input library. 
+
+  
+
+Functionals and methods: 
+
+Use a dispersion correction, like Grimme’s DFT-D3(BJ) method which includes dispersion in DFT calculations free of charge. Grimme's DFT-D3(BJ) method is very robust, is crucial for reliably describing noncovalent interaction dominated potential energy surfaces and dispersion becomes more and more important as the molecule grows larger in size. 
+
+For systems with heavy atoms, the default grid settings are no longer applicable and can result in considerable geometrical errors. A too small grid can sometimes even slow down geometry optimizations or even prevent one from ever reaching the minimum. Using a larger than default grid often speeds up the geometry optimization as fewer optimization steps are needed. 
+
+For transition metal compounds things are bit different compared to organic molecules. BP86 and TPSS/TPSSh functionals show excellent performance for first-row transition metal geometries while PBE0 is recommended as you go down the periodic table, while single-point calculations with hybrid functionals (such as TPSSh, B3LYP or PBE0) can give more reliable energies or molecular properties of transition metal compounds. Unfortunately, performance is very system-dependent and DFT functionals often fail to describe the static correlation present in open-shell transition metal compounds. The covalency of metal-ligand or even metal-metal bonds is strongly affected by the amount of Hartree-Fock exchange in the functional. GGA functionals may overestimate the covalency of bonds while hybrid functionals with HF exchange of say, 30% or higher, will give too ionic bonds. Metal-metal bonds are often better described by GGA functionals than hybrid functionals. 
+
+Minnesota functionals such as M06-L, M06 and M06-2X are known to be more sensitive to the integration grid than other functionals. In Gaussian the use of an Ultrafine grid is recommended. 
+
+Use of ECP: 
+
+If your molecule does not contain elements heavier than Kr, (1st row TMs) then you typically should not use an ECP, especially if there is only 1 heavy atom present like many TM complexes. Stick with an all-electron approach so as not to not sacrifice accuracy for marginal speed-up. 
+
+LANL2DZ and SDD basis-set ECP combinations for 1st TM row atoms are NOT recommended due to their bad accuracy, non-relativistic/relativistic all-electron calculations are much better. 
+
+Basis sets: 
+
+Use the largest basis set you can afford to use for your computational project without straining resources unnecessarily or do a basis set convergence study. 
+
+Rule of thumb: Energies and geometries are usually fairly converged at the DFT level when using a balanced polarized triple-zeta basis set (such as def2-TZVP) while MP2 and other post-HF (wavefunction theory) methods converge slower w.r.t. the basis set. Special basis sets and/or uncontracted basis sets may be required for some molecular properties: chemical shifts, spin-spin couplings, electric field gradients, hyperfine couplings etc 
+
+For transition metal systems, a triple-zeta basis set on the metal is usually a minimum requirement and one should certainly aim for triple-zeta quality geometries in general for all elements (for really bulky organic ligands, this may not be necessary). Geometry optimizations with a quadruple-zeta basis set is almost never required (usually practically identical to triple-zeta geometries). 
+
+Try to stick with one family of basis sets that is available for all the elements of your system. Mixing and matching basis sets from different families can lead to problems (and looks messy). The Ahlrichs def2 basis set family which covers most of the periodic table can be recommended for DFT calculations. This family of basis set is more reliable than the older Ahlrichs family (called XVP or def-XVP in the literature, where X can be S, TZ, QZ) or the split-valence Pople basis sets (6-31G, 6-311G etc.) for DFT calculations. 
+
+If your molecule contains an element heavier than Kr (i.e. second TM row etc.) then it is recommended to use either a relativistic approximation or to replace the core electrons of that element with an effective core potential. 
+
+A list of recommendations for basis sets can be seen here. 
+
+Using a diffuse basis set is recommended for anions, large soft molecular systems and very electronegative elements (eg. 6-31+G(d,p), aug-cc-pVTZ). 
+
+Polarisation functions are also recommended for describing bonding between ligand atoms and the metal. Using * or (d) for ligand-metal interactions and ** or (d,p) for metal-hydrogen interactions (agnostic). This accounts for orbital asymmetry and charge polarisation within the bond. 
+
+Finally the most important thing to consider is the Accuracy-Time cost of your method. For large data sets long optimizations may not be optimal. Whereas for singular structures accuracy may be more important. 
