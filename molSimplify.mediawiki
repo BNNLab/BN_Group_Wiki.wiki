@@ -6,9 +6,7 @@ molSimplify is an open source toolkit for the automated, first-principles screen
 
 The recommended installation method for molSimplify is using Conda. molSimplify requires a Python 2.7 environment to run correctly (see Python section for setup) and can be installed with: 
 
-‎<pre>
-conda install -c hjkgroup molSimplify
-</pre>
+‎<pre> conda install -c hjkgroup molSimplify </pre>
 
 To use the machine learning features included with molSimplify, Tensorflow is required, but is only supported for python 2.7 on Linux. Therefore Linux is recommended over windows for using molSimplify. 
 
