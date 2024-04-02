@@ -11,6 +11,7 @@ List of important pages:
   * [[Calibration]]
 * [[IT and software]]
   * [[Thesis and report writing]]
+  * [[Linux for personal computers]]
 * [[Coding]]
   * [[Cheminformatics]]
   * [[Linux workstation]]
