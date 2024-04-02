@@ -12,53 +12,44 @@ The main reason why the majority of people still use Windows is because they nee
 
 == 3. Recommended distros ==
 
-Debian/Ubuntu based distributions of Linux are recommended for the availability of relevant software to Chemistry, and for their extensive online support and literature. The current three hassle-free distros you should look into are: 
+* Debian/Ubuntu based distributions of Linux are recommended for the availability of relevant software to Chemistry, and for their extensive online support and literature. The current three hassle-free distros you should look into are: 
 
-Ubuntu: Ubiquitous and extremely well supported. Whatever you want to do, someone else must have put a how-to guide on the internet. Used by many chemists and scientists. Try to get a LTS (long term support) version. 
+* Ubuntu: Ubiquitous and extremely well supported. Whatever you want to do, someone else must have put a how-to guide on the internet. Used by many chemists and scientists. Try to get a LTS (long term support) version. 
 
-Elementary OS: A beautiful and fast Mac OS-like distro, which get everything out of the way so you can focus on your work. Version 5.1.6 and the upcoming version 6 are matured and stable. Elementary OS is the best choice for a laptop. 
+* Elementary OS: A beautiful and fast Mac OS-like distro, which get everything out of the way so you can focus on your work. Version 5.1.6 and the upcoming version 6 are matured and stable. Elementary OS is the best choice for a laptop. 
 
-MX Linux: Simple and fast with no flash. This is what you should use if you don't like Ubuntu 'modern' interface and don't mind the occasional terminal black magic. 
+* POP OS: Another Ubuntu-based distro which is very well designed and set up. It is amongst the most popular distro for desktop PCs these days. 
 
 == 4. Linux alternatives for common software in Windows ==
 
-Window software 
+{| class="wikitable"
+|-
+|Windows software
+|Linux counterpart
+|-
+|Mail/Calendar
+|Evolution/Thunderbird, or just plain web-browser
+|-
+|MS Office
+|LibreOffice
+|-
+|Endnote
+|Mendeley, Zotero or BibTex
+|-
+|ChemDraw
+|Marvin Sketch
+|-
+|OneDrive
+|Insync (with business OneDrive) $30
+|-
+|MobaXterm
+|Native ssh and Filezilla
+|-
+|MS Teams
+|Web-based version with Edge or Chrome/Chromium browser (NOT Firefox!)
+|-
+|Adobe Photoshop
+|Gimp 2
+|}
 
-Linux counterpart 
-
-Mail/Calendar 
-
-Evolution 
-
-MS Office 
-
-LibreOffice 
-
-MS Word 
-
-Texmaker 
-
-Endnote 
-
-Mendeley or BibTeX 
-
-ChemDraw 
-
-Marvin Sketch 
-
-OneDrive 
-
-Insync (with business OneDrive) $30 
-
-Mobaxterm 
-
-native ssh and Filezilla 
-
-MS Teams 
-
-MS Teams (Linux version) 
-
-Adobe Photoshop 
-
-Gimp 2 
-
+The biggest current disadvantage with Linux is the lack of software on AppsAnywhere, which was designed for Windows.
