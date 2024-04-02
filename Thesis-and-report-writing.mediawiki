@@ -1,0 +1,62 @@
+# 1. LaTeX vs MS Word/LibreOffice
+
+This comparison is for thesis/report only. For short documents, unless you are a veteran LaTeX user with readily suitable templates, LibreOffice Writer and MS Word are faster to work with. Anyone using Linux can still access MS Word in their outlook.office.com account. 
+
+{| class="wikitable"
+|+Comparison between writing tools
+|-
+|LaTeX/TeXmaker
+|MS Word/LibreOffice
+|-
+|Produces beautiful and professional pdf's as output
+|Produces .docx files and reasonable pdf files. 
+|-
+|Formatting is consistent and UniLeeds template is available. Inserted items stay put 
+|Formatting of large document is inconsistent, inserted items moves around as the document grows 
+|-
+|Insert pictures, not editable ChemDraw items
+|Insert pictures and editable ChemDraw items
+|-
+|Complex tables are difficult to build. Online tools available to deal with this. 
+|Complex tables are easy to build 
+|-
+|Referencing is easy with BibTeX 
+|Referencing is easy with Endnote and Mendeley 
+|-
+|Fast (especially with older computers, as long as the images are not high-res) and distraction free to allow one to focus on the writing 
+|Slow to very slow with large documents and older computers. Writing and formatting at the same time, fighting with random page breaks and moving figures/schemes  
+|-
+|Extremely easy to break into different files for chapters, preface, acknowledgements, etc. and call them into the thesis file
+|Can break into chapters, with additional work required to match page numbering and figure/scheme numbering for the final printed version. Large files used to be prone to corruption
+|-
+|Take a few days to master
+|Very familiar by now
+|-
+|Plenty of tutorials and guides online
+|Training provided by the university 
+|-
+|Most collaborators don't use LaTeX, so pdf of joint document drafts. Less important now that standard pdf viewers allow comments and annotations
+|Most collaborators use MS Word, so .docx of joint document drafts
+|-
+|Available online via Overleaf.com, letting you access and edit your documents from any computer with internet
+|Available online vis OneDrive/Office 365, letting you access and edit your documents from any computer with internet
+|}
+
+
+# 2. Software and tools 
+
+To write your thesis/report, you'll need 3 main tools: 
+
+A suitable text editor: MS Word/LibreOffice or Overleaf account or TeXmaker 
+
+A chemical structure editor: ChemDraw or Marvin Sketch/GChemPaint 
+
+A reference manager: Endnote or Mendeley or BibTeX 
+
+The office support through the university is mainly for MS Word+ChemDraw+Endnote in either Windows or Mac. These are all available for free through the IT Shop. Training course on thesis writing will be based on these tools. 
+
+For those using Linux, the combination is TeXmaker+Marvin Sketch/GChemPaint+BibTeX, which are all FREE. LibreOffice Writer will work with Mendeley, but and is now very compatible with MS Word generated documents. 
+
+The TeXmaker+Marvin Sketch/GChemPaint+BibTeX combination is also feasible in Windows and Mac. In that case, it's a personal choice between MS Word and TeXmaker. Either combination will work, but there are pros and cons to each, which are listed in the section below. Whatever you choose, pick one combination and master those tools so they won't be a distraction for your final thesis. 
+
+Overleaf if a very powerful writing tool which is completely web-based. All the technical issues of Latex are handled automatically behind the scenes,and one only need to find the correct template before cracking on with the content. It is advisable to not use high-res images with Overleaf, as they can significantly slow down the compiling process.
