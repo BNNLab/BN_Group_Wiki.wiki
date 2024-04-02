@@ -29,5 +29,5 @@ conda activate rdkit-env
 conda install -c conda-forge notebook
 conda install -c conda-forge nb_conda_kernels
 conda install -c rdkit rdkit
-conda deactivate```
-
+conda deactivate
+```
