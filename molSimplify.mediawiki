@@ -32,67 +32,67 @@ Below is an overview of the inputs used in a molSimplify input file.
 |Value 
 |Description 
 |-
-|-rundir  
+| -rundir  
 |"directory" 
 |Directory where the structure will be generated 
 |-
-|-name 
+| -name 
 |"name" 
 |Name of the file 
-|-
-|-core 
+| -
+| -core 
 |copper 
 |Core of the complex, metal or more complex structure 
 |-
-|-oxstate 
+| -oxstate 
 |I 
 |Oxidation state of the metal
 |-
-|-coord 
+| -coord 
 |3 
 |Coordination number of the metal 
 |-
-|-geometry 
+| -geometry 
 |tpl 
 |Complex geometry (eg. trigonal planar) 
 |-
-|-lig 
+| -lig 
 |C1CCN2C[C@@H]3C[C@@H](CN4CCCC[C@H]34)[C@@H]2C1,C1CCNCC1 
 |Ligands, separated by commas. Can be a SMILES code, xyz or mol file. 
 |-
-|-ligooc 
+| -ligooc 
 |1, 1 
 |Number of each ligand, separated by commas 
 |-
-|-smicat 
+| -smicat 
 |[4, 12], [4] 
 |Coordinating atoms in SMILES string enclosed in square brackets and separated by a comma for each ligand 
 |-
-|-spin 
+| -spin 
 |1 
 |Spin multiplicity of the complex 
 |-
-|-ff 
+| -ff 
 |UFF 
 |Force field used in structure optimization 
 |-
-|-ffoption 
+| -ffoption 
 |ba 
 |Force field options, before (b), after (a), before and after (ba) addition to metal 
 |-
-|-keepHs 
+| -keepHs 
 |auto,false 
 |Keep/remove hydrogen atoms on coordinating atoms. Auto uses rules, True removes all Hs. False removes no Hs. 
 |-
-|-ligalign 
+| -ligalign 
 |1 
 |Uses smart alignment to add ligands to the structure based on steric bulk (1-true, 0-false) 
 |-
-|-MLbonds 
+| -MLbonds 
 |2.0 
 |Fix metal-ligand bond length (eg. 2.0 angstroms) 
 |-
-|-skipANN 
+| -skipANN 
 |True 
 |Skip using machine learning bond length prediction. Only available for certain metals and geometries. 
 |}
