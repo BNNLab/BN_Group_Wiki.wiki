@@ -6,7 +6,7 @@ At the end of your placement/degree/contract, you are expected to clean up your 
 
 You are also expected to leave an electronic copy of your report/thesis. The best practice would be to update this report as you go along. Don’t expect to be able to go back and characterise a compound at the end, as this has frequently been found to be disaster. Too many things can go wrong in research! 
 
-All data and report should be store in the group shared Y: drive. 
+All data and report should be given to Bao in a dedicated HDD or via shared OneDrive folders. This is extremely important to support publication activities, even after a member left the group.
 
 # 2. Leaver form 
 
@@ -16,7 +16,7 @@ It is important that this step is not missed so that admin staff know to remove 
 
 Please remember to ask your leavers to fill in the following form when they are leaving the department:- 
 
-https://forms.office.com/Pages/ResponsePage.aspx?id=qO3qvR3IzkWGPlIypTW3y5hidzkaOWpKtL5CAugcz4dUNks2MUZWVk85T0tBUUtRV040Rlc0RVZZQiQlQCN0PWcu 
+https://forms.office.com/r/g3MBH9Zaew
 
 Once the leavers form has been submitted, all Supervisors/PIs will need to approve it via Teams.  When a form has been submitted you will receive a notification.  Please make sure you approve these as they come through so that the leavers process is not delayed.  If your leaver has not completed the proper checks please reject and give a reason for rejection in the comments.  We would like this process to be as easy, efficient and as quick as possible for all involved so please do let us know of any feedback you might have to support this. 
 
