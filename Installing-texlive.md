@@ -1,7 +1,7 @@
-=== What is texlive ===
-=== Installing in Windows ===
-=== Installing MacOS ===
-=== Installing in Linux ===
+== What is texlive ==
+== Installing in Windows ==
+== Installing MacOS ==
+== Installing in Linux ==
 
 This post is intended to help you install the latest version of TeXLive (including pdflatex, xelatex, and many other things). If you haven’t installed TexLive on your system yet, please jump directly to Step 4. These instructions should also work on Mac, but I have tested them only on an Ubuntu system.
 
