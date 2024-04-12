@@ -11,6 +11,7 @@ List of important pages:
   * [[Calibration]]
 * [[IT and software]]
   * [[Thesis and report writing]]
+    * [[Installing texlive]]
   * [[Linux for personal computers]]
 * [[Coding]]
   * [[Cheminformatics]]
