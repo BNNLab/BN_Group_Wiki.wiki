@@ -7,7 +7,7 @@ We recommend using Anaconda as a platform for python as it provides easy module 
 
 Several IDEs are available to write your python code in: 
 
-Jupyter Notebook: Useful for writing and testing code in chunks as well as sharing between users. Best used for data analysis and processing. It's available through Anaconda installation, which should be on all university computers in the group. Otherwise, it can be install with the command:
+[Jupyter Notebook](https://jupyter.org/): Useful for writing and testing code in chunks as well as sharing between users. Best used for data analysis and processing. It's available through Anaconda installation, which should be on all university computers in the group. Otherwise, it can be install with the command:
 
 `pip install notebook`
 
@@ -46,6 +46,8 @@ More in-depth documentation can be seen [here](https://docs.conda.io/projects/co
 
 * **matplotlib**: creating graphs 
 
+* **plotly**: for creating interactive plots 
+
 * **rdkit**: toolkit for cheminformatics 
 
 * **openbabel**: search, convert and analyse chemical data from molecular modelling 
@@ -57,6 +59,10 @@ More in-depth documentation can be seen [here](https://docs.conda.io/projects/co
 * **scikit-learn**: core machine learning package 
 
 * **scipy**: core package for scientific analysis
+
+* **pyscf**: molecular modelling and DFT calculation in Python
+
+* **gpu4pyscf**: running pyscf with GPUs, which speeds up optimisation jobs by 10-100 times
 
 ## How to use matplotlib 
 
