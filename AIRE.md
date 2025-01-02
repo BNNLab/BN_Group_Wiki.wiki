@@ -95,7 +95,7 @@ A job on AIRE will, like on ARC4, consists of a `.sh` file for queuing, and the 
 module load openmpi				# load the modules needed for the job
 python /mnt/scratch/chmbnn/ALTRCA_5_cpu.py      # Run job, may need conda activate environment
 ```
-The output file `.out` will capture all the output to the terminal, if the job is run directly with out the queue system. The default name is `slurm-job#.out`, which is not helpful afterward. So the first 3 lines are very important to get right.
+The output file `.out` will capture all the output to the terminal, if the job is run directly with out the queue system. The default name is `slurm-<job_number>.out`, which is not helpful afterward. So the first 3 lines are very important to get right.
 
 Once you have the `.sh` and job files set up, you can queue the job with:
 
@@ -107,7 +107,22 @@ To check your job status, use the command:
 
 This will only list your jobs. The job ID number obtained with this is useful if you need to kill off a job. If that's the case, use the command:
 
-`scancel job_number`
+`scancel <job_number>`
 
 ## 4.2 A job using GPUs
 
+To request GPUs, the `.sh` file can be used as shown below:
+
+```
+#!/bin/bash -l              
+#SBATCH --job-name=ALTRCA_5
+#SBATCH --output=%x.out
+#SBATCH -p gpu --gres=gpu:2                           # Requesting 2 GPUs
+#SBATCH --mem=128GB
+#SBATCH -t 48:00:00
+#SBATCH --mail-type=BEGIN,END
+#SBATCH --mail-user=chmbnn@leeds.ac.uk
+
+module load cuda                                      # Loading cuda is essential if you plan to use the GPUs
+python /mnt/scratch/chmbnn/ALTRCA_5.py                # Run job
+```
