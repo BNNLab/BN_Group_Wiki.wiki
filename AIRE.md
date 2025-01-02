@@ -17,16 +17,21 @@ Currently, the best way to access AIRE is by 'ssh', VPN is not needed. To transf
 
 ## 2.1 Connecting through a terminal
 
+To connect, open the terminal and use the command below:
+
+'ssh username@login1.aire.leeds.ac.uk -J username@rash.leeds.ac.uk'
+
+You will be prompted with DUO authentication, selection option 1, which will push the request to your phone with the DUO app. Approve the request and the terminal will prompt you to enter your password. This needs to be done every time you login. You may want to create an alias for the command to simplify the process.
+
+To upload and download file, open the terminal and use the command below:
+
+'scp username@login1.aire.leeds.ac.uk -J username@rash.leeds.ac.uk'
+
+The authentication is similar to with 'ssh'. The variations to download or upload files, folders are already well documented [elsewhere](https://www.geeksforgeeks.org/scp-command-in-linux-with-examples/). The command 'get' and 'put' after connecting via 'scp' seem to work just as well. When uploading and downloading folders or multiple files, it's much simpler to zip them up first and unzip at the destination.
+
 ## 2.2 Connecting through MobaXterm
 
-From a university computer, VPN or on University wifi networks: 
 
-`ssh [username@arc3.leeds.ac.uk](mailto:username@arc3.leeds.ac.uk)`
 
-From off-campus: 
-
-```ssh [username@remote-access.leeds.ac.uk ](mailto:username@remote-access.leeds.ac.uk)
-ssh [username@arc3.leeds.ac.uk](mailto:username@arc3.leeds.ac.uk)  
-
-```
+# 3. Files and folders
 
