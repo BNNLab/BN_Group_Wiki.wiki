@@ -83,7 +83,7 @@ A job on AIRE will, like on ARC4, consists of a `.sh` file for queuing, and the 
 ```
 #!/bin/bash -l              
 #SBATCH --job-name=ALTRCA_5_cpu			# specify job name, which will be used as the filename for output file
-#SBATCH --output=%x.output			# specify output filename
+#SBATCH --output=%x.out			        # specify output filename, all output to the terminal will be saved here
 #SBATCH -p himem 				# request high memory node (only needed for CCSD DFT calculations)
 #SBATCH --cpus-per-task=8			# ask for 8 CPUs
 #SBATCH --mem-per-cpu=16GB			# ask for 16GB per CPU
@@ -95,6 +95,19 @@ A job on AIRE will, like on ARC4, consists of a `.sh` file for queuing, and the 
 module load openmpi				# load the modules needed for the job
 python /mnt/scratch/chmbnn/ALTRCA_5_cpu.py      # Run job, may need conda activate environment
 ```
+The output file `.out` will capture all the output to the terminal, if the job is run directly with out the queue system. The default name is `slurm-job#.out`, which is not helpful afterward. So the first 3 lines are very important to get right.
+
+Once you have the `.sh` and job files set up, you can queue the job with:
+
+`sbatch job.sh`
+
+To check your job status, use the command:
+
+'squeue -u username'
+
+This will only list your jobs. The job ID number obtained with this is useful if you need to kill off a job. If that's the case, use the command:
+
+`scancel job_number`
 
 ## 4.2 A job using GPUs
 
