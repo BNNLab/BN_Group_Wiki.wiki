@@ -69,6 +69,7 @@ Connecting through MobaXterm is more or less the same process, but with a nice g
 # 3. Files and folders
 
 When you first login to AIRE, you'll be at your home folder: `/users/username/`. You have a standard allocation of 30GB. This will just be enough for 3-4 conda environments. So you have to be careful on what you use this space for. You can check your remaining quota with the command below:
+
 `quota -s`
 
 For high throughpbut calculations and molecular modelling, the jobs can be upload to `/mnt/scratch/username`, you may need to go to `mnt/scratch` and use the command `mkdir` to make your own username folder the first time. There is much more space here (TBs), but this is a scratch folder and will be cleared out regularly. So run your jobs and download the results. Do not just leave them there.
@@ -104,7 +105,7 @@ Once you have the `.sh` and job files set up, you can queue the job with:
 
 To check your job status, use the command:
 
-'squeue -u username'
+`squeue -u <username>`
 
 This will only list your jobs. The job ID number obtained with this is useful if you need to kill off a job. If that's the case, use the command:
 
