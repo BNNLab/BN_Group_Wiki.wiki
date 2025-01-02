@@ -7,11 +7,13 @@ We recommend using Anaconda as a platform for python as it provides easy module 
 
 Several IDEs are available to write your python code in: 
 
-Jupyter Notebook: Useful for writing and testing code in chunks as well as sharing between users.  
+Jupyter Notebook: Useful for writing and testing code in chunks as well as sharing between users. Best used for data analysis and processing. It's available through Anaconda installation, which should be on all university computers in the group. Otherwise, it can be install with the command:
 
-Spyder:  A more traditional IDE for writing python scripts, not compatible with Jupyter notebooks. 
+`pip install notebook`
 
-PyCharm: Available separately from anaconda but has conda and github integration as well as compatibilty with traditional python scripts and Jupyter notebooks. Available free for students. 
+[Visual Studio Code](https://code.visualstudio.com/): More useful for running complex code and managing conda environments. Its drawback are that it is a little slow and has a reasonably steep learning curve. It's available through AppsAnywhere on university computers.
+
+[Sublime Text](https://www.sublimetext.com/): Version 4 is fast, light and extremely flexible. It can do most things Visual Studio Code does, but faster. There's a large user community online so googling will solve most problems. It's available through AppsAnywhere on university computers.
 
 ## Using Anaconda 
 
