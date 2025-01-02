@@ -7,14 +7,14 @@ Other than its much improved capabilities, the most important changes from [ARC]
 * AIRE uses `Slurm` queuing system, which is much easier to manage.
 * AIRE has separate modules for `cuda` and `gcc`, which can be used with `module load ###`. The list of available module can be found with 'module avail'. Lastly, attempt to install packages which overlap with existing modules will fail.
 * The current modules are: 
-** cuda
-** gcc
-** openblas
-** openmpi (relevant to ORCA!)
-** apptainer
-** miniforge (no need to install anaconda, which save space; you may want to install `miniconda` if the packages you need are not available through `miniforge`).
-** python 3.13
-** imb
+   * cuda
+   * gcc
+   * openblas
+   * openmpi (relevant to ORCA!)
+   * apptainer
+   * miniforge (no need to install anaconda, which save space; you may want to install `miniconda` if the packages you need are not available through `miniforge`).
+   * python 3.13
+   * imb
 
 The main documentation for users is at https://arcdocs.leeds.ac.uk/aire/welcome.html and all users are recommended to consult it. Only the most essential information to begin using AIRE is included here.
 
