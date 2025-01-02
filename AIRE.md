@@ -83,17 +83,17 @@ A job on AIRE will, like on ARC4, consists of a `.sh` file for queuing, and the 
 ```
 #!/bin/bash -l              
 #SBATCH --job-name=ALTRCA_5_cpu			# specify job name, which will be used as the filename for output file
-#SBATCH --output=%x.output				# specify output filename
-#SBATCH -p himem 						# request high memory node (only needed for CCSD DFT calculations)
-#SBATCH --cpus-per-task=8				# ask for 8 CPUs
-#SBATCH --mem-per-cpu=16GB				# ask for 16GB per CPU
-#SBATCH -t 48:00:00						# set maximum length of the job
-#SBATCH --mail-type=begin				# ask Slurm to send an email when the job starts
-#SBATCH --mail-type=end 				# ask Slurm to send an email when the job ends
-#SBATCH --mail-user=chmbnn@leeds.ac.uk	# specify the email address to send to
+#SBATCH --output=%x.output			# specify output filename
+#SBATCH -p himem 				# request high memory node (only needed for CCSD DFT calculations)
+#SBATCH --cpus-per-task=8			# ask for 8 CPUs
+#SBATCH --mem-per-cpu=16GB			# ask for 16GB per CPU
+#SBATCH -t 48:00:00				# set maximum length of the job
+#SBATCH --mail-type=begin			# ask Slurm to send an email when the job starts
+#SBATCH --mail-type=end 			# ask Slurm to send an email when the job ends
+#SBATCH --mail-user=chmbnn@leeds.ac.uk	        # specify the email address to send to
 
-module load openmpi						# load the module needed for the job
-python /mnt/scratch/chmbnn/ALTRCA_5_cpu.py                # Run job, may need conda activate environment
+module load openmpi				# load the modules needed for the job
+python /mnt/scratch/chmbnn/ALTRCA_5_cpu.py      # Run job, may need conda activate environment
 ```
 
 ## 4.2 A job using GPUs
