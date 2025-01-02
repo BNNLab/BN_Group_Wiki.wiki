@@ -72,3 +72,12 @@ https://matplotlib.org/3.1.1/api/
 Guide using Jupyter Notebook: 
 
 Click [here](https://leeds365.sharepoint.com/sites/TEAM-BNGroup/Shared%20Documents/Machine%20learning%20and%20cheminformatics/How%20to%20use%20matplotlib.ipynb).
+
+# 2. Topics
+
+  * [[Cheminformatics]]
+  * [[Linux workstation]]
+  * [[ARC]]
+  * [[AIRE]]
+  * [[KNIME]]
+  * [[molSimplify for organometallics]]
