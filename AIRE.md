@@ -35,7 +35,7 @@ Connecting through MobaXterm is more or less the same process, but with a nice g
 
 Step 1: Start a new session with the `Session` button in the top left corner.
 
-![Step 1 with MobaXterm](https://drive.google.com/file/d/1itAyNqHr5MRTPgp8WQ0tLWLFUbSG96E-/view?usp=drive_link)
+![Step 1 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step1.png)
 
 Step 2:
 
