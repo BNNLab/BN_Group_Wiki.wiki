@@ -39,13 +39,23 @@ Step 1: Start a new session with the `Session` button in the top left corner.
 
 Step 2:
 
+![Step 2 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step2.png)
+
 Step 3:
+
+![Step 3 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step3.png)
 
 Step 4:
 
+![Step 4 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step4.png)
+
 Step 5:
 
+![Step 5 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step5.png)
+
 Step 6:
+
+![Step 6 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step6.png)
 
 
 # 3. Files and folders
