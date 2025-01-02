@@ -65,7 +65,7 @@ For high throughpbut calculations and molecular modelling, the jobs can be uploa
 
 # 4. Typical job setup
 
-All users are strongly recommended to read the documentation on job types and variables here: [https://arcdocs.leeds.ac.uk/aire/usage/job_type.html]
+All users are strongly recommended to read the documentation on job types and variables here: [https://arcdocs.leeds.ac.uk/aire/usage/job_type.html](https://arcdocs.leeds.ac.uk/aire/usage/job_type.html)
 
 ## 4.1 A standard job
 
