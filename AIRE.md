@@ -37,26 +37,25 @@ Step 1: Start a new session with the `Session` button in the top left corner.
 
 ![Step 1 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step1.png)
 
-Step 2:
+Step 2: Use `login1.aire.leeds.ac.uk` as the host and specify your username.
 
 ![Step 2 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step2.png)
 
-Step 3:
+Step 3: Click on the `Advanced SSH settings` tab, and change the `SSH-browser type` to SCP, either enhanced or normal speed.
 
 ![Step 3 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step3.png)
 
-Step 4:
+Step 4: Now we set up the SSH gateway by clicking on the `Network settings` tab and then the `SSH gateway (jump host)` button
 
 ![Step 4 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step4.png)
 
-Step 5:
+Step 5: Input `rash.leeds.ac.uk` for the remote host and your username. Click OK **twice** to finish setting up the connection.
 
 ![Step 5 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step5.png)
 
-Step 6:
+Step 6: Double click on the connection to start it, you will be prompted for the DUO authentication, input `1` then OK. The request for approval will be sent to your phone. Approve it and then you will be prompted for your passwords. MobaXterm will remember these, so you will not have to type your password the next time (unlike with the terminal approach), but the DUO authentication will happen every time.
 
 ![Step 6 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step6.png)
-
 
 # 3. Files and folders
 
