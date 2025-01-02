@@ -25,12 +25,27 @@ You will be prompted with DUO authentication, selection option 1, which will pus
 
 To upload and download file, open the terminal and use the command below:
 
-'scp username@login1.aire.leeds.ac.uk -J username@rash.leeds.ac.uk'
+`scp username@login1.aire.leeds.ac.uk -J username@rash.leeds.ac.uk`
 
 The authentication is similar to with `ssh`. The variations to download or upload files, folders are already well documented [elsewhere](https://www.geeksforgeeks.org/scp-command-in-linux-with-examples/). The command `get` and `put` after connecting via `scp` seem to work just as well. When uploading and downloading folders or multiple files, it's much simpler to zip them up first and unzip at the destination.
 
 ## 2.2 Connecting through MobaXterm
 
+Connecting through MobaXterm is more or less the same process, but with a nice graphic interface. 
+
+Step 1: Start a new session with the `Session` button in the top left corner.
+
+![Step 1 with MobaXterm](https://drive.google.com/file/d/1itAyNqHr5MRTPgp8WQ0tLWLFUbSG96E-/view?usp=drive_link)
+
+Step 2:
+
+Step 3:
+
+Step 4:
+
+Step 5:
+
+Step 6:
 
 
 # 3. Files and folders
