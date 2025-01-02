@@ -28,13 +28,13 @@ Currently, the best way to access AIRE is by `ssh`, VPN is not needed. To transf
 
 To connect, open the terminal and use the command below:
 
-`ssh username@login1.aire.leeds.ac.uk -J username@rash.leeds.ac.uk`
+`ssh <username>@login1.aire.leeds.ac.uk -J <username>@rash.leeds.ac.uk`
 
 You will be prompted with DUO authentication, selection option 1, which will push the request to your phone with the DUO app. Approve the request and the terminal will prompt you to enter your password. This needs to be done every time you login. You may want to create an alias for the command to simplify the process.
 
 To upload and download file, open the terminal and use the command below:
 
-`scp username@login1.aire.leeds.ac.uk -J username@rash.leeds.ac.uk`
+`scp <username>@login1.aire.leeds.ac.uk -J <username>@rash.leeds.ac.uk`
 
 The authentication is similar to with `ssh`. The variations to download or upload files, folders are already well documented [elsewhere](https://www.geeksforgeeks.org/scp-command-in-linux-with-examples/). The command `get` and `put` after connecting via `scp` seem to work just as well. When uploading and downloading folders or multiple files, it's much simpler to zip them up first and unzip at the destination.
 
@@ -68,11 +68,11 @@ Connecting through MobaXterm is more or less the same process, but with a nice g
 
 # 3. Files and folders
 
-When you first login to AIRE, you'll be at your home folder: `/users/username/`. You have a standard allocation of 30GB. This will just be enough for 3-4 conda environments. So you have to be careful on what you use this space for. You can check your remaining quota with the command below:
+When you first login to AIRE, you'll be at your home folder: `/users/<username>/`. You have a standard allocation of 30GB. This will just be enough for 3-4 conda environments. So you have to be careful on what you use this space for. You can check your remaining quota with the command below:
 
 `quota -s`
 
-For high throughpbut calculations and molecular modelling, the jobs can be upload to `/mnt/scratch/username`, you may need to go to `mnt/scratch` and use the command `mkdir` to make your own username folder the first time. There is much more space here (TBs), but this is a scratch folder and will be cleared out regularly. So run your jobs and download the results. Do not just leave them there.
+For high throughpbut calculations and molecular modelling, the jobs can be upload to `/mnt/scratch/<username>`, you may need to go to `mnt/scratch` and use the command `mkdir` to make your own username folder the first time. There is much more space here (TBs), but this is a scratch folder and will be cleared out regularly. So run your jobs and download the results. Do not just leave them there.
 
 # 4. Typical job setup
 
