@@ -17,6 +17,7 @@ List of important pages:
   * [[Cheminformatics]]
   * [[Linux workstation]]
   * [[ARC]]
+  * [[AIRE]]
   * [[KNIME]]
   * [[molSimplify for organometallics]]
 * Molecular modelling
