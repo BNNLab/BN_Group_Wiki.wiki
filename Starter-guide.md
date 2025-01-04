@@ -31,9 +31,9 @@ These are great tool with one draw-back. Other than Co-pilot through Leeds' regi
 
 ## Characterisation data 
 
-All novel compounds (cannot be found in Reaxys) will have to be fully characterised (1H, 13C NMR, IR, UV (if UV active) and MS, and others if required). If your compound is known, then you will need to match 2 of the above data with literature values. If the literature does not provide the full characterisation of the compound, it is your duty to the community to do it. All these need to be included in your report. 
+All novel compounds (cannot be found in Reaxys) will have to be fully characterised (<sup>1</sup>H, 13C NMR, IR, UV (if UV active) and MS, and others if required). If your compound is known, then you will need to match 2 of the above data with literature values. If the literature does not provide the full characterisation of the compound, it is your duty to the community to do it. All these need to be included in your report. 
 
-A form for this has been conveniently prepared in the Y: drive at \Data\Forms. 
+A form for this has been conveniently prepared in the group folder on Teams. 
 
 ## NMR and store registration 
 
