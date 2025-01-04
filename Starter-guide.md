@@ -27,7 +27,7 @@ The main programming language in the group is Python and bash scripts, although 
 
 ## ChatGPT, Co-pilot and similar services
 
-These are great tool with one draw-back. Other than Co-pilot through Leeds' registered logins, the ownership of the data in your queries is a grey area legally. We prefer to run local LLMs to support our work on our own computers. That way, potential intellectual properties are not compromised. Instructions on how to do this can be found at [Running local LLMs].
+These are great tool with one draw-back. Other than Co-pilot through Leeds' registered logins, the ownership of the data in your queries is a grey area legally. We prefer to run local LLMs to support our work on our own computers. That way, potential intellectual properties are not compromised. Instructions on how to do this can be found at [[Running local LLMs]].
 
 ## Characterisation data 
 
@@ -75,7 +75,7 @@ The lab-book must stay in the lab, especially if you have a reaction overnight. 
 
 # 4. Internal services
 
-Store orders, waste disposal, other admin forms, access to MS, NMR, etc. can all be found at the group [Sharepoint]{https://leeds365.sharepoint.com/sites/TEAM-BNGroup}.
+Store orders, waste disposal, other admin forms, access to MS, NMR, etc. can all be found at the group [Sharepoint](https://leeds365.sharepoint.com/sites/TEAM-BNGroup).
 
 # 5. IT and software 
 
