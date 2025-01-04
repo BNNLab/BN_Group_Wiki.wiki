@@ -13,6 +13,7 @@ List of important pages:
 * [[IT and software]]
   * [[Thesis and report writing]]
     * [[Installing texlive]]
+  * [[Running local LLMs]]
   * [[Linux for personal computers]]
 * [[Coding]]
   * [[Cheminformatics]]
