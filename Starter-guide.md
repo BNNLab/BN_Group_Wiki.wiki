@@ -49,7 +49,7 @@ New chemicals should be labelled with the group name (BNN) and the date of arriv
 
 ## Group data and computer related issues 
 
-See [NMR data], software installation and IT facilties. 
+See [Data storage], [[IT and software]]. 
 
 # 3. Lab practice 
 
@@ -77,7 +77,9 @@ The lab-book must stay in the lab, especially if you have a reaction overnight. 
 
 Store orders, waste disposal, other admin forms, access to MS, NMR, etc. can all be found at the group [Sharepoint](https://leeds365.sharepoint.com/sites/TEAM-BNGroup).
 
-# 5. Data 
+# 5. Data
+
+Storing and managing research data is an essential part of a researcher's training. New members should consult the page on [[Data storage]] before they start.
 
 # 6. Other resources 
 
