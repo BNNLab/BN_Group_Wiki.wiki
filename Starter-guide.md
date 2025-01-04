@@ -1,6 +1,4 @@
-# 1. Registration 
-
-# 2. Getting started 
+# 1. Getting started 
 
 ## Supervisor Contact 
 
@@ -13,12 +11,23 @@ Mobile: 07833924420
 Email: b.nguyen@leeds.ac.uk 
 ```
 
-
-The best way to reach Prof. Nguyen in non-urgent cases is by email. 
+Once you have the university's username, you should inform Prof. Nguyen so you can be added to the group Teams. This will give you access to group-wide messages and help from other group members before you arrive in person. The best way to reach Prof. Nguyen in non-urgent cases is by email and messaging via Microsoft Teams.
 
 ## Accommodation 
 
 Most students and postdocs rent properties from outside the university, but for students and short term placements, the university provide an accommodation service, which can be found at http://accommodation.leeds.ac.uk/. 
+
+# 2. Research standards
+
+## Coding
+
+The code generated during your research should be regularly backed up into a designated GitHub repository. This is also part of the PhD thesis submission. You should register for an account on GitHub and let Prof. Nguyen known so you can be added to the correct repository.
+
+The main programming language in the group is Python and bash scripts, although other languages may be used when required.
+
+## ChatGPT, Co-pilot and similar services
+
+These are great tool with one draw-back. Other than Co-pilot through Leeds' registered logins, the ownership of the data in your queries is a grey area legally. We prefer to run local LLMs to support our work on our own computers. That way, potential intellectual properties are not compromised. Instructions on how to do this can be found at [Running local LLMs].
 
 ## Characterisation data 
 
@@ -40,7 +49,7 @@ New chemicals should be labelled with the group name (BNN) and the date of arriv
 
 ## Group data and computer related issues 
 
-See NMR data, software installation and IT facilties. 
+See [NMR data], software installation and IT facilties. 
 
 # 3. Lab practice 
 
@@ -52,7 +61,7 @@ The normal working hours are 8.30 – 18.00, week days only. However, reaction t
 
 A safety induction will be given at the start of your placement, outlining the emergency procedures and contacts. No eating and drinking is allowed in the lab at any time. Your bag should be left in the write-up area. Lab coats and gloves must never enter the write-up area.. If you are the last person who leave the lab, then it is your duty to make sure everything is safe, including what is in other people’s fumehoods. 
 
-For overnight reactions, you'll need a form signed by Dr Bao Nguyen or a PDRA which you will display clearly next to your reaction. 
+For overnight reactions, you'll need a form signed by Prof. Nguyen or a PDRA which you will display clearly next to your reaction. 
 
 Please remember that all experiments need to have their COSSH form properly filled in and countersigned by Dr Bao Nguyen or a PDRA. Any change in scale or procedure to an old experiment would result in a new COSSH form to be signed. Reactions on scale >5g generally need a new COSSH form each time. 
 
@@ -64,7 +73,9 @@ All experiments need to be included in your lab-book, WITH PROPER RISK ASSESSMEN
 
 The lab-book must stay in the lab, especially if you have a reaction overnight. Please feel free to make a copy of it if you are writing up using the photocopier machine or your mobile phone. 
 
-# 4. Intranet resources 
+# 4. Internal services
+
+Store orders, waste disposal, other admin forms, access to MS, NMR, etc. can all be found at the group [Sharepoint]{https://leeds365.sharepoint.com/sites/TEAM-BNGroup}.
 
 # 5. IT and software 
 
@@ -72,6 +83,9 @@ The lab-book must stay in the lab, especially if you have a reaction overnight. 
 
 # 7. Other resources 
 
-# 8. Useful/less software 
+# 8. Useful software 
+
+These changes all the time as technology improves. The current potentially very useful software are:
+
 
 # 9. Spectroscopy facilities 
