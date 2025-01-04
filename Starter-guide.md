@@ -77,15 +77,30 @@ The lab-book must stay in the lab, especially if you have a reaction overnight. 
 
 Store orders, waste disposal, other admin forms, access to MS, NMR, etc. can all be found at the group [Sharepoint](https://leeds365.sharepoint.com/sites/TEAM-BNGroup).
 
-# 5. IT and software 
+# 5. Data 
 
-# 6. Data 
+# 6. Other resources 
 
-# 7. Other resources 
-
-# 8. Useful software 
+# 7. Useful and free software 
 
 These changes all the time as technology improves. The current potentially very useful software are:
 
+* **Topspin** (https://www.bruker.com/en/products-and-solutions/mr/nmr-software/topspin.html) from Bruker: Best software for NMR processing, with very advanced features for power users. Now free for academic use and can be installed on Windows, MacOS, and Linux.
 
-# 9. Spectroscopy facilities 
+* **LM Studio** (https://lmstudio.ai/): The software you need to run a local LLM model on your desktop computer. The other option is Msty. 
+
+* **Zim wiki** (https://zim-wiki.org/): Free, open-source and portable wiki which can be put inside a folder in your OneDrive account, giving you access to all your notes (including images) from anywhere, any platform. Zim wiki is also very simple to understand and manage.
+
+* **Sublime Text** (https://www.sublimetext.com/) is available cross-platform, fast and can be customised for coding. Once set up, it can manage conda environments, has full Anaconda IDE capabilities and run Python script directly.
+
+* **Visual Studio Code**: Slower than Sublime Text, but with more bells and whistles, if you like that sort of things.
+
+* **OneNote** is an extremely useful cross-platform note-taking software. It's greatest advantage is that it sync with your university account, and the notes are sync across all devices, including your mobile phone. 
+
+* **Freefilesync** (https://freefilesync.org/download.php) is a very useful and free synchronisation tool to back up your data. An encripted 32 or 64 GB usb stick is recommended for this (in addition to your OneDrive). 
+
+* **Insync** (https://www.insynchq.com/) is a cheap tool to sync with your OneDrive in Linux, allowing seamless transition between the computer at work (Windows desktop) and your own Linux computer. 
+
+* **mechaSVG** (https://github.com/ricalmang/mechaSVG) is a very useful tool to produce nice pictures of computed reaction pathway.
+
+* **Overleaf.com**: This web tool is for writing Latex documents (theses, reports, and manuscripts), including collaborative writing. It works across all operating systems and is very convenient when moving between different computers. The draw-back is the need for internet access. University of Leeds as a pro license for all students and staff members.
