@@ -14,6 +14,7 @@ List of important pages:
   * [[Thesis and report writing]]
     * [[Installing texlive]]
   * [[Running local LLMs]]
+  * [[Kaggle and Colab]]
   * [[Linux for personal computers]]
 * [[Coding]]
   * [[Cheminformatics]]
