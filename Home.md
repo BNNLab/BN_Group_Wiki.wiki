@@ -26,3 +26,5 @@ List of important pages:
   * [[Gaussian]]
   * [[xTB and CREST]]
   * [[TD-DFT]]
+  * [[PyScf]]
+  * [[GPU4PyScf]]
