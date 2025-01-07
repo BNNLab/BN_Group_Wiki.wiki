@@ -38,7 +38,7 @@ To upload a file, open the terminal and use the command below:
 
 To download:
 
-`scp -oProxyCommand="ssh -W %h:%p <username>@rash.leeds.ac.uk" <username>@login1.aire.leeds.ac.uk:/mnt/scratch/<username>/filename`/location/filename`
+`scp -oProxyCommand="ssh -W %h:%p <username>@rash.leeds.ac.uk" <username>@login1.aire.leeds.ac.uk:/mnt/scratch/<username>/filename /location/filename`
 
 The authentication is similar to with `ssh`. The variations to download or upload files, folders are already well documented [elsewhere](https://www.geeksforgeeks.org/scp-command-in-linux-with-examples/). The command `get` and `put` after connecting via `scp` seem to work just as well. When uploading and downloading folders or multiple files, it's much simpler to zip them up first and unzip at the destination.
 
