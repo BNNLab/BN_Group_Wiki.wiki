@@ -42,6 +42,8 @@ To download:
 
 The authentication is similar to with `ssh`. The variations to download or upload files, folders are already well documented [elsewhere](https://www.geeksforgeeks.org/scp-command-in-linux-with-examples/). The command `get` and `put` after connecting via `scp` seem to work just as well. When uploading and downloading folders or multiple files, it's much simpler to zip them up first and unzip at the destination.
 
+A more convenient way to upload and download is to use the two script files (username needs to be changed): `aire_up.sh` and `aire_down.sh`. You can create your own alias inside `.bashrc` to make this even easier in the terminal.
+
 ## 2.2 Connecting through MobaXterm
 
 Connecting through MobaXterm is more or less the same process, but with a nice graphic interface. 
