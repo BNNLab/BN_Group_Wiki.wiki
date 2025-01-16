@@ -24,8 +24,9 @@ List of important pages:
   * [[KNIME]]
   * [[molSimplify for organometallics]]
 * Molecular modelling
-  * [[Gaussian]]
+  * [[Gaussian16]]
   * [[xTB and CREST]]
   * [[TD-DFT]]
   * [[PyScf]]
   * [[GPU4PyScf]]
+  * [[ORCA6]]
