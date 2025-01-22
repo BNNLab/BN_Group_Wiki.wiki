@@ -35,20 +35,19 @@ The full command to create a conda environment named MChem_env with the latest P
 
 ```bash
 conda create -n MChem_env -c conda-forge rdkit
-```bash
-
+```
 To activate the newly created environment, use:
 
 ```bash
 conda activate MChem_env
-```bash
+```
 
 Once inside the environment, you can verify that RDKit is installed by opening Python and running:
 
 ```python
 from rdkit import Chem
 print(Chem.MolFromSmiles("CCO"))
-```bash
+```
 
 If RDKit is installed correctly, this command should return a valid molecular object rather than None.
 
