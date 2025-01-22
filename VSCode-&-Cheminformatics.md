@@ -1,4 +1,13 @@
-1.# **VS Code Setup Guide for Python & Jupyter**  
+# **1. Download and install Anaconda via AppsAnywhere**
+
+1. Ensure you have VPN connection via pulse Secure if not using a university computer.
+2. Navigate to [appsanywhere](https://appsanywhere.leeds.ac.uk/).
+3. Search for `Anaconda Python` and press Launch.
+4. Once launched, install with the default settings.
+5. You do not have to install jupyter or pycharm as part of the installation, you do not need to open the program after it has been installed.
+
+
+# **2. VS Code Setup Guide for Python & Jupyter**  
 
 ## **Step 1. Install Python & Jupyter Extensions**  
 1. Open **VS Code**.  
@@ -21,7 +30,7 @@
 
 ## **Step 3. Install & Configure `flake8` (Linting) and `black` (Formatting)**  
 
-### **Install `flake8` and `black`**  
+### **Install `flake8` and `black`**
 Run the following command inside your Conda environment:  
 
 ```bash
@@ -40,18 +49,18 @@ Alternatively, add the following to your *settings.json*:
     "python.linting.flake8Enabled": true
 }
 ```
-*Enable Auto-Formatting* with `black`
+**Enable Auto-Formatting** with `black`
 1. Go to Settings (Ctrl+,).
-2. Search for `"Editor: Default Formatter"` and select *Black*.
+2. Search for `"Editor: Default Formatter"` and select **Black**.
 3. Enable format-on-save by searching for `"Editor: Format On Save"` and checking the box.
 
-Alternatively, add this to *settings.json*:
+Alternatively, add this to **settings.json**:
 {
     "editor.defaultFormatter": "ms-python.black-formatter",
     "editor.formatOnSave": true
 }
 
-## *Step 4. Verify the Setup*
+## **Step 4. Verify the Setup**
 1. Open a Python file in VS Code.
 2. Run Ctrl+S to check if black auto-formats your code.
 3. Introduce a small mistake in your code and check if flake8 highlights it.
