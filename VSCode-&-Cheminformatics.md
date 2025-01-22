@@ -28,9 +28,9 @@ Run the following command inside your Conda environment:
 conda install -c conda-forge black `flake8`
 ```
 ## *Enable Linting* with `flake8`
-    1. Open VS Code Settings (Ctrl+,).
-    2. Search for `"python.linting.enabled"` and enable it.
-    3. Search for `"python.linting.flake8Enabled"` and enable it.
+1. Open VS Code Settings (Ctrl+,).
+2. Search for `"python.linting.enabled"` and enable it.
+3. Search for `"python.linting.flake8Enabled"` and enable it.
 
 Alternatively, add the following to your *settings.json*:
 
@@ -41,9 +41,9 @@ Alternatively, add the following to your *settings.json*:
 }
 ```
 *Enable Auto-Formatting* with `black`
-    1. Go to Settings (Ctrl+,).
-    2. Search for `"Editor: Default Formatter"` and select *Black*.
-    3. Enable format-on-save by searching for `"Editor: Format On Save"` and checking the box.
+1. Go to Settings (Ctrl+,).
+2. Search for `"Editor: Default Formatter"` and select *Black*.
+3. Enable format-on-save by searching for `"Editor: Format On Save"` and checking the box.
 
 Alternatively, add this to *settings.json*:
 {
@@ -52,10 +52,11 @@ Alternatively, add this to *settings.json*:
 }
 
 ## *Step 4. Verify the Setup*
-    1. Open a Python file in VS Code.
-    2. Run Ctrl+S to check if black auto-formats your code.
-    3. Introduce a small mistake in your code and check if flake8 highlights it.
-    4. Open a Jupyter Notebook (.ipynb) and ensure it runs correctly.
+1. Open a Python file in VS Code.
+2. Run Ctrl+S to check if black auto-formats your code.
+3. Introduce a small mistake in your code and check if flake8 highlights it.
+4. Open a Jupyter Notebook (.ipynb) and ensure it runs correctly.
+
 Your VS Code is now set up for Python development with Anaconda, Jupyter, `flake8`, and `black`.
 
 # 2. RDKit  
