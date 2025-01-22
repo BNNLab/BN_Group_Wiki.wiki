@@ -29,7 +29,7 @@ The best way to use RDKit is through Anaconda. You can create a conda environmen
 conda activate
 ```
 
-If Conda is installed properly, you should see the text (base) before the directory address. It is not recommended to use the base environment for working. Instead, you should create a new environment. To initiate this, use the keyword create followed by the --name or -n flag, then specify the environment name, e.g., "MChem_env". If you need a specific Python version (lower than the latest available), you can specify it using the python= flag. Additionally, if certain channels (repositories) are required, such as conda-forge for RDKit, you can specify them using the -c flag.
+If Conda is installed properly, you should see the text (base) before the directory address. It is not recommended to use the base environment for working. Instead, you should create a new environment. To initiate this, use the keyword create followed by the --name or -n flag, then specify the environment name, e.g., "MChem_env". If you need a specific Python version (lower than the latest available), you can specify it using the "python=" (e.g. --python=3.8) flag. Additionally, if certain channels (repositories) are required, such as conda-forge for RDKit, you can specify them using the -c flag.
 
 The full command to create a conda environment named MChem_env with the latest Python version and RDKit installed is:
 
