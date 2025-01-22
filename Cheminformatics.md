@@ -51,6 +51,6 @@ print(Chem.MolFromSmiles("CCO"))
 
 If RDKit is installed correctly, this command should return a valid molecular object rather than None.
 
-For more information on RDKit and its functionalities, visit the [official documentation](https://www.rdkit.org/docs/GettingStartedInPython.html), with a more in-depth guide on set-up [here].(https://depth-first.com/articles/2020/08/17/getting-started-rdkit-and-jupyter/)
+For more information on RDKit and its functionalities, visit the [official documentation](https://www.rdkit.org/docs/GettingStartedInPython.html), with a more in-depth guide on set-up [here](https://depth-first.com/articles/2020/08/17/getting-started-rdkit-and-jupyter/).
 
 The RDKit [blog](https://greglandrum.github.io/rdkit-blog/about.html) is also a useful source of information for newer RDKit functions such as fingerprint generators.
