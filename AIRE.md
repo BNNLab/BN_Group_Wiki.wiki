@@ -72,6 +72,8 @@ Connecting through MobaXterm is more or less the same process, but with a nice g
 
 ![Step 6 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step6.png)
 
+## 2.2 Connecting via WinSCP
+
 # 3. Files and folders
 
 When you first login to AIRE, you'll be at your home folder: `/users/<username>/`. You have a standard allocation of 30GB. This will just be enough for 3-4 conda environments. So you have to be careful on what you use this space for. You can check your remaining quota with the command below:
