@@ -1,13 +1,13 @@
-# **VS Code Setup Guide for Python & Jupyter**  
+1.# **VS Code Setup Guide for Python & Jupyter**  
 
-## **1. Install Python & Jupyter Extensions**  
+## **Step 1. Install Python & Jupyter Extensions**  
 1. Open **VS Code**.  
 2. Go to **Extensions** (Ctrl+Shift+X).  
 3. Search for and install:  
    - **Python** (Microsoft)  
    - **Jupyter** (Microsoft)  
 
-## **2. Set Up Anaconda as the Default Python Interpreter**  
+## **Step 2. Set Up Anaconda as the Default Python Interpreter**  
 1. Open VS Code and press **Ctrl+Shift+P** to open the Command Palette.  
 2. Type **"Python: Select Interpreter"** and select it.  
 3. Choose the **Anaconda environment** (it should have `conda` in the path).  
@@ -19,7 +19,7 @@
      ```
    - Restart VS Code and repeat the above steps.  
 
-## **3. Install & Configure `flake8` (Linting) and `black` (Formatting)**  
+## **Step 3. Install & Configure `flake8` (Linting) and `black` (Formatting)**  
 
 ### **Install `flake8` and `black`**  
 Run the following command inside your Conda environment:  
@@ -40,10 +40,23 @@ Alternatively, add the following to your *settings.json*:
     "python.linting.flake8Enabled": true
 }
 ```
+*Enable Auto-Formatting* with `black`
+    1. Go to Settings (Ctrl+,).
+    2. Search for `"Editor: Default Formatter"` and select *Black*.
+    3. Enable format-on-save by searching for `"Editor: Format On Save"` and checking the box.
+
+Alternatively, add this to *settings.json*:
 {
-    "python.linting.enabled": true,
-    "python.linting.flake8Enabled": true
+    "editor.defaultFormatter": "ms-python.black-formatter",
+    "editor.formatOnSave": true
 }
+
+## *Step 4. Verify the Setup*
+    1. Open a Python file in VS Code.
+    2. Run Ctrl+S to check if black auto-formats your code.
+    3. Introduce a small mistake in your code and check if flake8 highlights it.
+    4. Open a Jupyter Notebook (.ipynb) and ensure it runs correctly.
+Your VS Code is now set up for Python development with Anaconda, Jupyter, `flake8`, and `black`.
 
 # 2. RDKit  
 
