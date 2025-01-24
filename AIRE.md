@@ -80,7 +80,9 @@ When you first login to AIRE, you'll be at your home folder: `/users/<username>/
 
 `quota -s`
 
-For high throughpbut calculations and molecular modelling, the jobs can be upload to `/mnt/scratch/<username>`, you may need to go to `mnt/scratch` and use the command `mkdir` to make your own username folder the first time. There is much more space here (TBs), but this is a scratch folder and will be cleared out regularly. So run your jobs and download the results. Do not just leave them there.
+For high throughpbut calculations and molecular modelling, the jobs can be upload to `/mnt/scratch/<username>`, you may need to go to `mnt/scratch` and use the command `mkdir` to make your own username folder the first time. There is much more space here (TBs), but this is a scratch folder and will be cleared out regularly. So run your jobs and download the results. Do not just leave them there. 
+
+Sometimes a completely full scratch folder will not let new jobs run as there is no space to write to them. Navigate into your scratch folder with `cd $SCRATCH` then delete all the files with `rm -r *`. Afterwards navigate back to your home directory with `$HOME`.
 
 # 4. Typical job setup
 
