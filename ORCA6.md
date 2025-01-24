@@ -1,9 +1,9 @@
 ```
 #!/bin/bash
-#SBATCH --job-name={molecule.Identifier}
-#SBATCH --time={time}
-#SBATCH --mem={RAM_per_CPU*CPU_num}G
-#SBATCH --ntasks={CPU_num}
+#SBATCH --job-name={JOB_NAME}
+#SBATCH --time={HH:MM:SS}
+#SBATCH --mem={RAM_PER_CPU*CPU_NUMBER}G
+#SBATCH --ntasks={CPU_NUMBER}
 #SBATCH --cpus-per-task=1
 
 module load openmpi
@@ -18,13 +18,13 @@ mkdir -p $SCRATCH_DIR
 cd $SCRATCH_DIR
 
 # Copy input files to the scratch directory
-cp {user_name_path}{output_dir_name.split("/")[-1]}/{molecule.Identifier}.inp $SCRATCH_DIR
+cp {$HOME/FOLDER_CONTAINING_INPUT_FILE}/{JOB_NAME}.inp $SCRATCH_DIR
 
 # Run ORCA with MPI
-mpirun --bind-to core --map-by slot -np $SLURM_CPUS_PER_TASK {ORCA_exe_dir} {molecule.Identifier}.inp > {molecule.Identifier}.out
+mpirun --bind-to core --map-by slot -np $SLURM_CPUS_PER_TASK {$HOME/FOLDER_CONTAINING_ORCA6}/orca {JOB_NAME}.inp > {JOB_NAME}.out
 
 # Copy results back to permanent storage
-cp {molecule.Identifier}.out {user_name_path}{output_dir_name.split("/")[-1]}/
+cp {JOB_NAME}.out {$HOME/FOLDER_CONTAINING_INPUT_FILE}/
 
 # Clean up the scratch directory
 rm -rf $SCRATCH_DIR
