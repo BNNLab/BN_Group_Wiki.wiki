@@ -1,3 +1,5 @@
+A `.sh` submission file for ORCA6, recommend using python to mass produce these files for `AIRE`. In a seperate `.sh` file. ORCA6 needs `openmpi` to multithread.
+
 ```
 #!/bin/bash
 #SBATCH --job-name={JOB_NAME}
