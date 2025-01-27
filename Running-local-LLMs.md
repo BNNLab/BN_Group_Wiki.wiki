@@ -20,5 +20,5 @@ LM Studio can be download at: [https://lmstudio.ai/download](https://lmstudio.ai
 * Step 6: At the top right, there is a button with a flask icon. That's the settings for the model, which are also accessible with Ctrl+B.
 ![Step 6 with LM Studio](https://github.com/BNNLab/BN_Group_Wiki/blob/main/lmstudio_step6.jpg)
 
-* Step 7: You can change these setting as you go along and see how the model responses. To understand them, some additional reading is recommended.
+* Step 7: You can change these setting as you go along and see how the model responses. To understand them, some additional reading is recommended. Different LLMs have different settings, but most of them should allow you to change the number of CPU cores and the amount of RAM dedicated to the model.
 ![Step 7 with LM Studio](https://github.com/BNNLab/BN_Group_Wiki/blob/main/lmstudio_step7.jpg)
