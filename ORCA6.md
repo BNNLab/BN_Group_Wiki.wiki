@@ -1,3 +1,8 @@
+# Installation of ORCA6 on AIRE
+
+
+# Running ORCA6 jobs
+
 A `.sh` submission file for ORCA6, recommend using python to mass produce these files for `AIRE`. In a seperate `.sh` file, write the `sbatch` commands to submit the submission files at once. In a seperate `.sh` file. ORCA6 needs `openmpi` to multithread.
 
 ```
