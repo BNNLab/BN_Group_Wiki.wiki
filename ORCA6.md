@@ -41,6 +41,7 @@ rm -rf $SCRATCH_DIR
 # 3. ORCA input Jobs
 
 ## 3.1. ORCA input of DLPNO-CCSD(T) job
+Only use basis set that is at least triple-zeta `cc-pVTZ` for decent results.
 ```
 ! DLPNO-CCSD(T) cc-pVTZ cc-pVTZ/C 
 
