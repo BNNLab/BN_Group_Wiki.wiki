@@ -62,3 +62,5 @@ The amount of resources resquested in the `.sh` submission file determines how m
 # 4. Guidance on DFT Opt, TSOpt and Freq Jobs
 
 # 5. Guidance on use of xTB in ORCA6
+
+# 6. Guidance on use of Nudge Elastic Band method to find TS
