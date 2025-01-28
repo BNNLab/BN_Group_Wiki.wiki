@@ -41,7 +41,7 @@ rm -rf $SCRATCH_DIR
 # 3. ORCA input Jobs
 
 ## 3.1. ORCA input of DLPNO-CCSD(T) job
-Only use basis set that is at least triple-zeta `cc-pVTZ` for decent results. Please note that this input file only applies to molecules with a multiplicity of 1. The `%maxcore` command tells ORCA6 the maximum amount of RAM per CPU it can use, it is recommended to be 75 % of the actual allocated RAM per CPU. `%maxcore` reads it as `MB`, not `GB`.
+Only use basis set that is at least triple-zeta, like `cc-pVTZ`, for decent results. Please note that this input file only applies to molecules with a multiplicity of 1. The `%maxcore` command tells ORCA6 the maximum amount of RAM per CPU it can use, it is recommended to be 75 % of the actual allocated RAM per CPU. `%maxcore` reads it as `MB`, not `GB`.
 ```
 ! DLPNO-CCSD(T) cc-pVTZ cc-pVTZ/C 
 
