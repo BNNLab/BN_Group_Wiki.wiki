@@ -10,8 +10,8 @@ A `.sh` submission file for ORCA6, recommend using python to mass produce these 
 ```
 #!/bin/bash
 #SBATCH --job-name={JOB_NAME}
-#SBATCH --time={HH:MM:SS}                #Wallclock time
-#SBATCH --mem={RAM_PER_CPU*CPU_NUMBER}G
+#SBATCH --time={HH:MM:SS}                 # Wallclock time
+#SBATCH --mem={RAM_PER_CPU*CPU_NUMBER}G   # RAM requested to be shared between all CPUs
 #SBATCH --ntasks={CPU_NUMBER}
 #SBATCH --cpus-per-task=1
 
