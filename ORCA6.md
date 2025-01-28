@@ -50,7 +50,7 @@ rm -rf $SCRATCH_DIR
     nprocs 8
 end
 
-*xyz -1 1
+*xyz {FormalChargeOfMolecule} {MultiplicityOfMolecule}
 {XYZ_BLOCK}
 *
 ```
