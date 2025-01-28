@@ -57,7 +57,10 @@ end
 ```
 
 ## 3.2. Computational Resouces Required for DLPNO-CCSD(T) calculations
-The amount of resources resquested in the `.sh` submission file determines how much prioity the job will have. Couple cluster calculations are the most expensive type of calculation but also the most chemically accurate. Fortunately orca has the cheapest form in its arsenal of methods that scales in a linear fashion in terms of CPU time and RAM required. The calculation needs a minumin of `10 GB` of RAM and then `400 MB` of RAM added on for every additional basis set function. It is recommend to request `30 minuets` of CPU time (`3.75 minuets` wallclock time over 8 CPUs) for up to 120 basis set functions. Beyond 120 basis set functions add `142.18 seconds` of CPU time (`17.77 seconds` wallclock time over 8 CPUs) for every additional basis set function to the requested CPU time.
+
+The amount of resources resquested in the `.sh` submission file determines how much prioity the job will have. Couple cluster calculations are the most expensive type of calculation but also the most chemically accurate. Fortunately orca has the cheapest form in its arsenal of methods that scales in a linear fashion in terms of CPU time and RAM required.
+
+The calculation needs a minumin of `10 GB` of RAM and then `400 MB` of RAM added on for every additional basis set function. It is recommend to request `30 minuets` of CPU time (`3.75 minuets` wallclock time over 8 CPUs) for up to 120 basis set functions. Beyond 120 basis set functions add `142.18 seconds` of CPU time (`17.77 seconds` wallclock time over 8 CPUs) for every additional basis set function to the requested CPU time. Information on all the different basis sets can be found at `https://www.basissetexchange.org/`
 
 # 4. Guidance on DFT Opt, TSOpt and Freq Jobs
 
