@@ -1,5 +1,7 @@
 # Installation of ORCA6 on AIRE
 
+The installation file for ORCA6 is stored either on the BN Group share point at `/Documents/General/ORCA/` or for the latest version, it can be found at `https://orcaforum.kofo.mpg.de/app.php/portal`
+
 
 # Running ORCA6 jobs
 
@@ -25,13 +27,13 @@ mkdir -p $SCRATCH_DIR
 cd $SCRATCH_DIR
 
 # Copy input files to the scratch directory
-cp {$HOME/FOLDER_CONTAINING_INPUT_FILE}/{JOB_NAME}.inp $SCRATCH_DIR
+cp $HOME/{FOLDER_CONTAINING_INPUT_FILE}/{JOB_NAME}.inp $SCRATCH_DIR
 
 # Run ORCA with MPI
-mpirun --bind-to core --map-by slot -np $SLURM_CPUS_PER_TASK {$HOME/FOLDER_CONTAINING_ORCA6}/orca {JOB_NAME}.inp > {JOB_NAME}.out
+mpirun --bind-to core --map-by slot -np $SLURM_CPUS_PER_TASK $HOME/{FOLDER_CONTAINING_ORCA6}/orca {JOB_NAME}.inp > {JOB_NAME}.out
 
 # Copy results back to permanent storage
-cp {JOB_NAME}.out {$HOME/FOLDER_CONTAINING_INPUT_FILE}/
+cp {JOB_NAME}.out $HOME/{FOLDER_CONTAINING_INPUT_FILE}/
 
 # Clean up the scratch directory
 rm -rf $SCRATCH_DIR
