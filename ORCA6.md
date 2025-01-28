@@ -1,6 +1,6 @@
 # Installation of ORCA6 on AIRE
 
-The zip file for ORCA6 is stored either on the BN Group share point at `/Documents/General/ORCA/` or for the latest version, it can be found at `https://orcaforum.kofo.mpg.de/app.php/portal`. Once the ORCA6 zip file is downloaded transfer it onto your `$HOME` directory on `AIRE`. Use the command `tar -xf orca_6_0_0_linux_x86-64_shared_openmpi416.tar.xz` to unzip the orca file. It will create a new directory called `orca_6_0_0_shared_openmpi416` that contains a whole plethroa of computational chemistry tools.
+The zip file for ORCA6 is stored either on the BN Group share point at `/Documents/General/ORCA/` or for the latest version, it can be found at `https://orcaforum.kofo.mpg.de/app.php/portal`. Once the ORCA6 zip file is downloaded transfer it onto your `$HOME` directory on `AIRE`. Use the command `tar -xf orca_6_0_0_linux_x86-64_shared_openmpi416.tar.xz` to unzip the orca file. It will create a new directory called `orca_6_0_0_shared_openmpi416` that contains a whole plethora of computational chemistry tools including the main executable `orca`.
 
 
 # Running ORCA6 jobs
@@ -38,3 +38,4 @@ cp {JOB_NAME}.out $HOME/{FOLDER_CONTAINING_INPUT_FILE}/
 # Clean up the scratch directory
 rm -rf $SCRATCH_DIR
 ```
+The amount of resources resquested in the `.sh` submission file determines how much prioity the job will have. 
