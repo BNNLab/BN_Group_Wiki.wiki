@@ -1,9 +1,9 @@
-# Installation of ORCA6 on AIRE
+# 1. Installation of ORCA6 on AIRE
 
 The zip file for ORCA6 is stored either on the BN Group share point at `/Documents/General/ORCA/` or for the latest version, it can be found at `https://orcaforum.kofo.mpg.de/app.php/portal`. Once the ORCA6 zip file is downloaded transfer it onto your `$HOME` directory on `AIRE`. Use the command `tar -xf orca_6_0_0_linux_x86-64_shared_openmpi416.tar.xz` to unzip the orca file. It will create a new directory called `orca_6_0_0_shared_openmpi416` that contains a whole plethora of computational chemistry tools including the main executable `orca`.
 
 
-# Running ORCA6 jobs
+# 2. Running ORCA6 jobs
 
 A `.sh` submission file for ORCA6, recommend using python to mass produce these files for `AIRE`. In a seperate `.sh` file, write the `sbatch` commands to submit the submission files at once. In a seperate `.sh` file. ORCA6 needs `openmpi` to multithread.
 
@@ -38,6 +38,9 @@ cp {JOB_NAME}.out $HOME/{FOLDER_CONTAINING_INPUT_FILE}/
 # Clean up the scratch directory
 rm -rf $SCRATCH_DIR
 ```
+# 3. ORCA input Jobs
 
-# Computational Resouces Required for DLPNO-CCSD(T) calculations
+## 3.1. ORCA input of DLPNO-CCSD(T) job
+
+## 3.2. Computational Resouces Required for DLPNO-CCSD(T) calculations
 The amount of resources resquested in the `.sh` submission file determines how much prioity the job will have. Couple cluster calculations are the most expensive type of calculation but also the most chemically accurate. Fortunately orca has the cheapest form in its arsenal of methods that scales in a linear fashion in terms of CPU time and RAM required. The calculation needs a minumin of `10 GB` of RAM and then `400 MB` of RAM added on for every additional basis set function. It is recommend to request `30 minuets` of CPU time (`3.75 minuets` wallclock time over 8 CPUs) for up to 120 basis set functions. Beyond 120 basis set functions add `142.18 seconds` of CPU time (`17.77 seconds` wallclock time over 8 CPUs) for every additional basis set function to the requested CPU time.
