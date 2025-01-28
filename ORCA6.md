@@ -38,4 +38,6 @@ cp {JOB_NAME}.out $HOME/{FOLDER_CONTAINING_INPUT_FILE}/
 # Clean up the scratch directory
 rm -rf $SCRATCH_DIR
 ```
+
+# Computational Resouces Required for DLPNO-CCSD(T) calculations
 The amount of resources resquested in the `.sh` submission file determines how much prioity the job will have. 
