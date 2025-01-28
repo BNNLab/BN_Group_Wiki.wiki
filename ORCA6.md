@@ -1,6 +1,6 @@
 # Installation of ORCA6 on AIRE
 
-The installation file for ORCA6 is stored either on the BN Group share point at `/Documents/General/ORCA/` or for the latest version, it can be found at `https://orcaforum.kofo.mpg.de/app.php/portal`
+The zip file for ORCA6 is stored either on the BN Group share point at `/Documents/General/ORCA/` or for the latest version, it can be found at `https://orcaforum.kofo.mpg.de/app.php/portal`. Once the ORCA6 zip file is downloaded transfer it onto your `$HOME` directory on `AIRE`. Use the command `tar -xf orca_6_0_0_linux_x86-64_shared_openmpi416.tar.xz` to unzip the orca file. It will create a new directory called `orca_6_0_0_shared_openmpi416` that contains a whole plethroa of computational chemistry tools.
 
 
 # Running ORCA6 jobs
