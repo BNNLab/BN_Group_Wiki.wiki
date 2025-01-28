@@ -44,10 +44,10 @@ rm -rf $SCRATCH_DIR
 ```
 ! DLPNO-CCSD(T) cc-pVTZ cc-pVTZ/C 
 
-%maxcore 26250
+%maxcore {RAM_PER_CPU*750}
 
 %pal
-    nprocs 8
+    nprocs {CPU_NUMBER}
 end
 
 *xyz {FormalChargeOfMolecule} {MultiplicityOfMolecule}
