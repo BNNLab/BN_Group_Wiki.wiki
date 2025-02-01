@@ -15,7 +15,7 @@ The workstation include a GPU and can be used to run jobs which are too big or t
 
 DO NOT install new software without permission from Prof. Nguyen. All users must read the READ_ME.txt file on the desktop before use. 
 
-# 3. Conda environment
+# 3. Conda environments
 
 The current list of environments are:
 
