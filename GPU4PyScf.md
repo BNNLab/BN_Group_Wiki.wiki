@@ -3,6 +3,7 @@
 It is strongly advisable to create a conda environment for this. 
 
 `conda create --name gpu4pyscf-env python=3.11`
+
 `conda activate gpu4pyscf-env`
 
 The package at the moment is not compatible with the latest version of Python, so 3.11 version is recommended.
