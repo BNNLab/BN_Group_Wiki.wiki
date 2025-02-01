@@ -1,10 +1,10 @@
-# 1. Software 
+ 1. Software 
 
 * MOPAC (2023)
-
 * anaconda 
-
-* cuda 
+* cuda
+* OCRA 6 (?)
+* xtb (?)
 
 
 # 2. Intro/logging in 
