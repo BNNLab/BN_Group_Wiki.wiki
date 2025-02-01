@@ -8,9 +8,6 @@ The package at the moment is not compatible with the latest version of Python, s
 
 Follow the first section of instructions on the GPU4pyscf Github:
 
-Installation
---------
-
 > [!NOTE]
 > The compiled binary packages support compute capability 6.0 and later (Pascal and later, such as Tesla P100, RTX 10 series and later).
 
