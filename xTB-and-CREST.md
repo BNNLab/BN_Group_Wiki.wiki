@@ -44,7 +44,17 @@ ulimit -s unlimited
 
 For more details commands see [here](https://xtb-docs.readthedocs.io/en/latest/commandline.html). 
 
-# 3. Using CREST: 
+# 3. Using CREST:
+
+## Multi-threading in CREST
+```
+chmod +x /users/cmsma/crest/crest
+export PATH=$PATH:/users/cmsma/crest/
+
+export OMP_NUM_THREADS=16
+
+crest mol1.xyz > mol1.out -T 16 --chrg 0
+```
 
 ## Conformer-Rotamer search: 
 
