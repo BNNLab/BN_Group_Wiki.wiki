@@ -10,3 +10,6 @@ However, our preferred method is using conda:
 
 `conda install -c pyscf pyscf`
 
+## How to use
+
+The full information and a Quick Start guide can be found at https://pyscf.org/quickstart.html. There are many examples on the dedicated GitHub at https://github.com/pyscf/pyscf/tree/master/examples.
