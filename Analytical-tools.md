@@ -192,7 +192,7 @@ Once downloaded it should open up and look like this:
 
 ![image](https://github.com/user-attachments/assets/be90a68a-5ece-42eb-9238-c3101146f672)
 
-Click data analysis. Open your file by locating either in Drives if its on your memory stick or Home if you've moved it across on to your computer, located the file and double click on the CSV, and your chromatogram will open up. 
+Click data analysis. Open your file by locating either in Drives if its on your memory stick or Home if you've moved it across on to your computer, locate the file and double click on the CSV, and your chromatogram will open up. 
 
 ![image](https://github.com/user-attachments/assets/52ac48e4-9c3b-4766-be8e-59f46e405aba)
 
@@ -279,6 +279,33 @@ Run the sequence:
 The same window you saw before will then pop up hit run sequence and then your samples are submitted. 
 
 ![image](https://github.com/user-attachments/assets/a0ca2443-44d9-4303-8458-57a7a23a4bf4)
+
+## Obtaining and Analysing Results:
+
+To get your results you will need a memory stick, just drag the data file you created across.
+
+You will need to download OPENChrom: https://www.openchrom.net/. (You may need to overcome uni IT). 
+Once downloaded it should open up and look like this: 
+
+![image](https://github.com/user-attachments/assets/be90a68a-5ece-42eb-9238-c3101146f672)
+
+Click data analysis. Open your file by locating either in Drives if its on your memory stick or Home if you've moved it across on to your computer, locate the file and double click on the .D file, and your chromatogram will open up. To view the mass spectrum double click on the peak, you can zoom in on the big and little windows: 
+
+![image](https://github.com/user-attachments/assets/f98cfc19-e1e2-4558-a092-bdf6fd63a172)
+
+
+# 5. Accurate Mass
+
+## General Information 
+Located in . Information can be found in the teams channel: Chemistry - G61 then on the LHS select the Accurate mass channel, https://teams.microsoft.com/v2/, you can find all of the information you need here: https://leeds365.sharepoint.com/:u:/r/sites/TEAM-Chemistry-G61/SitePages/Accurate-Mass-System-Training.aspx?csf=1&web=1&e=lMdec7. Training can be done by our very own superuser George or you can ask Stuart Warriner 
+
+## Sample prep 
+This is an extremely sensitive bit of kit, samples must be weighed and prepared very carefully, you do not want to be the person that breaks it by overloading the column. 
+
+![image](https://github.com/user-attachments/assets/e3c41e6a-f500-46cb-9014-39e1c7c0ef35)
+
+For all other information submitting/analysing samples go through: https://leeds365.sharepoint.com/:u:/r/sites/TEAM-Chemistry-G61/SitePages/Accurate-Mass-System-Training.aspx?csf=1&web=1&e=lMdec7
+
 
 
 
