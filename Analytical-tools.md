@@ -50,11 +50,59 @@ Everything is sent via email but if anything goes wrong it is all backed up on t
 
 ## General Info
 
-The LCMS is located in G61. All information about it is on the Teams Channel - Chemistry - G61 you should be added to this from the start.
+The LCMS is located in G61. All information about it is on the Teams Channel - Chemistry - G61, https://teams.microsoft.com/v2/ (you should be added to this from the start). Contact Jeanine Williams / Stuart Warriner with any problems.
 
 ## Sample Prep
 
-Samples should be made up to 1 mg/mL-1 in some polar solvent (MeOH is good), make sure no solid remains - we have little filters if needed.  
+Samples should be made up to 1 mg/mL in some polar solvent (MeOH is good), make sure no solid remains - we have little filters if needed. 
+
+## Submitting Samples  
+All samples need to be submitted beforehand on remote analyser NOT ON THE MACHINE https://azchemspec.leeds.ac.uk/. 
+![image](https://github.com/user-attachments/assets/90454169-8b1e-487a-b032-8b74e1c9890b)
+
+
+Add new sample:
+
+![image](https://github.com/user-attachments/assets/9aaf3a96-8562-4644-9003-70ce156a848c)
+
+
+
+Then change project to LCMS_G61. Experiment quickLC_Pos (standard LC method) 
+
+![image](https://github.com/user-attachments/assets/3b7d8194-8b24-45a4-b9b6-3bcb5d3a3acf)
+
+Put in your sample reference, leave barcode blank, leave injection at 1.0 and you can enter the target formula of you structure (this is not essential). Then hit submit. You *should* get an email with a barcode which you scan at the machine. 
+ 
+![image](https://github.com/user-attachments/assets/505d7ce1-40b5-4325-997a-6e132077b9b9)
+
+In the likely scenario you do not receive an email. Hit samples (the test tube on the LHS of remote analyser) then click on the barcode number and take a picture with your phone. Make sure to take your phone with the barcode and your sample in secondary containment to the machine.
+
+![image](https://github.com/user-attachments/assets/dc7e55b0-1135-4202-ab27-23170de84d27)
+
+## Running the sample
+
+The LCMS machine is sharp left as you enter G61. Scan your barcode using the scanner:
+
+![image](https://github.com/user-attachments/assets/1ac822ae-f0b7-41bf-b049-0a1384cf8180)
+
+Once the barcode has scanned it'll give you a barcode position: 
+
+![image](https://github.com/user-attachments/assets/2d603638-c29e-4480-b75e-c96f1293996d)
+
+
+Place your vial in the correct position then hit confirm on the ipad:
+
+![image](https://github.com/user-attachments/assets/3595cc82-b7f3-4740-9197-4c40c44c734d)
+
+
+## Analysing results 
+Tracking of the sample and results can be found on remote analyser.
+Go onto your sample > Files > Open the report.pdf
+
+
+![image](https://github.com/user-attachments/assets/581fd3cc-8e9b-4746-ad61-35c25d41ec52)
+
+
 
 
 # 3. HPLC 
