@@ -107,7 +107,7 @@ Go onto your sample > Files > Open the report.pdf
 
 # 3. HPLC 
 ## General Info 
-Located in the iPRD side room (B.37d). Mary Bayana (M.E.Bayana@leeds.ac.uk) is in charge of training and any problems. 
+Located in the iPRD side room (B.37d). Mary Bayana (M.E.Bayana@leeds.ac.uk) is in charge of training and any problems. You should not be putting any metals on the HPLC and avoid DCM. 
 ![image](https://github.com/user-attachments/assets/af895627-f24c-4965-abd1-262932d86bfa)
 
 
@@ -121,36 +121,41 @@ The HPLC is booked using Labshake (https://labshake.com/sign-in?next=http%3A%2F%
 ## Sample Submission 
 You will get shown all of this during training but sample submission is a little more complicated than LCMS. 
 
-Step 1: Login in to the computer (Password: chem123!)
-Step 2: Check reagent bottles match what the computer says and check that the waste bottle (under the desk on the left) is not full.
+**Step 1:** 
+Login in to the computer (Password: chem123!)
+
+**Step 2:**
+Check reagent bottles match what the computer says and check that the waste bottle (under the desk on the left) is not full.
 
 ![image](https://github.com/user-attachments/assets/a06bf3ae-b87b-4365-afca-2bae9eb44981)
 
-Step 3: Put your samples in the tray and make note of the positions (Letters left to right numbers front to back (1-10))
+**Step 3:**
+Put your samples in the tray and make note of the positions (Letters left to right numbers front to back (1-10))
 
 ![image](https://github.com/user-attachments/assets/05405d91-c901-4474-83a3-9a3b5290b96e)
 
-Step 4: Make a new folder for your data to go in. This PC > OSDISK (C:) > Users > Public > Public Documents > ChemStation > 1 > Data 
+**Step 4:**
+Make a new folder for your data to go in. This PC > OSDISK (C:) > Users > Public > Public Documents > ChemStation > 1 > Data 
 
 Make sure to label it with todays date then if you like follow it with reaction number. 
 
 ![image](https://github.com/user-attachments/assets/c7c54416-1a6e-49cb-9b1b-ba14785114da)
 
 
-Step 5: 
+**Step 5: **
 Load a new method: (You are welcome to use mine RNapier_GeneralMethod.M so long as you do not change it. Alternatively make a copy and rename it. This is a pretty standard method that should separate most things. For complicated separations consult Mary. 
 
 ![image](https://github.com/user-attachments/assets/12311a6d-1bf4-4ba4-b54a-34a6bfbc5ace)
 
 ![image](https://github.com/user-attachments/assets/7e5720e6-fcec-444f-a808-64ac17082679)
 
-Step 6: 
+**Step 6: **
 Load a sequence: (Again you are welcome to use one of mine 0108RN33.S but please make sure to not save it at the end (see below)) 
 
 ![image](https://github.com/user-attachments/assets/eed79f5f-3769-44bc-a873-4427f3599874)
 
 
-Step 7: 
+**Step 7: **
 Next set the sequence parameters so your data goes to the right place:
 
 ![image](https://github.com/user-attachments/assets/eea4970d-9584-4371-b676-216cdc47a421)
@@ -160,7 +165,7 @@ Select the new data file you correct it should be near the top, then hit ok:
 ![image](https://github.com/user-attachments/assets/b8ea8b7a-ed42-491e-bc76-e812198091ad)
 
 
-Step 8:
+**Step 8:**
 Adding your samples next go sequence table: 
 
 ![image](https://github.com/user-attachments/assets/1534dd8d-00e3-4b3a-8afb-e900f94f3bbf)
@@ -193,21 +198,121 @@ Click data analysis. Open your file by locating either in Drives if its on your 
 
 
 
+# 4. GCMS/MS 
 
+## General Info  
+The GCMS is located downstairs in the iPRD. Mary Bayana (M.E.Bayana@leeds.ac.uk) is in charge of training and any problems. Not many people use the GCMS so it is nice and quiet. You should not be putting any metals on the GCMS. Things with very high BP. or MW will not come off (so use HPLC instead) and anything with a V.low MW < 50 will fly straight through the column and not be observed.  
 
+![image](https://github.com/user-attachments/assets/bcc74b22-9c20-4082-9fa8-f1c27a710ecd)
 
-
-
-
-
-
-
-
-
-
-
-## General Info 
-# 4. GCMS 
 
 ## Sample Prep
 Samples should be made up to 1 mg/mL in some polar solvent (MeOH is good) **DO NOT USE WATER**, make sure no solid remains - we have little filters if needed.  
+
+
+## Booking the Machine
+Booked using labshake: https://labshake.com/user/mylab. 
+
+## Sample Submission
+
+Once the software is open you should see: 
+
+![image](https://github.com/user-attachments/assets/b1dd35bc-b91e-4577-87ce-37956e292429)
+
+**Step 1:** 
+Load Method: Use GH_method this is a standard method that will separate most normal things. You can copy it and rename it if you like. 
+
+![image](https://github.com/user-attachments/assets/7da23998-54c4-4325-9f2f-d6ecc05adede)
+
+![image](https://github.com/user-attachments/assets/95148b3e-ed3d-4dd3-a964-36026538899a)
+
+**Step 2:** 
+Edit Sequence:
+
+![image](https://github.com/user-attachments/assets/285b976e-9b8d-4ff5-95ec-cd90cb5f11c0)
+
+**Step 3:**
+Fill out sequence table: the following screen will pop up: 
+
+![image](https://github.com/user-attachments/assets/3a96e33d-8012-4c6f-a2df-16ca375da677)
+
+Change 'Name' column to sample name. Enter the vial position that you placed your sample in (the trays and plates are labelled on the machine). Make sure to select the correct method FOLDER (as shown below)
+
+![image](https://github.com/user-attachments/assets/dbc1a2d6-7913-41f5-9e5b-06d06728f956)
+
+Make sure to select the correct method file (create new folder here in the correct month) and enter the label you would like the data file to be called:
+
+![image](https://github.com/user-attachments/assets/6fb7c65b-58cc-4401-9ba0-4a08084d73ec)
+
+
+![image](https://github.com/user-attachments/assets/8d29afb8-29fa-486b-b665-1c3783908b60)
+
+Select sample or blank in 'Type' column. Then select the correct rack in which you have put your samples:
+ 
+![image](https://github.com/user-attachments/assets/79e6f413-7193-49f2-9578-20d4358c013a)
+
+
+Leave everything else and hit OK bottom RH corner. 
+
+**Step 4:**
+Validate the sequence: 
+
+![image](https://github.com/user-attachments/assets/b525418e-77a9-49a8-a815-7e4e82bd4d23)
+
+Make sure to change Data file Directory to your new folder. Label sequence comment to date and name, change operator name. Then hit run sequence, then hit no on the first window that pops up. Then hit yes on the sequence validation window:
+
+![image](https://github.com/user-attachments/assets/c5137ef4-25cc-41fd-8748-33e639d1e4a8)
+
+![image](https://github.com/user-attachments/assets/ea4cb491-bd97-475e-9c7b-18071c209257)
+
+![image](https://github.com/user-attachments/assets/7cba3d20-3e6e-4421-ade5-27f7170fb57b)
+
+The following window will pop up. Check the sequence file is correct and that the data path is correct and that the vial positions and names are also correct: 
+
+![image](https://github.com/user-attachments/assets/f1815531-7f50-488e-82ec-4ca7673c7118)
+
+**Step 5:**
+Run the sequence:
+
+![image](https://github.com/user-attachments/assets/3202bfc1-2aed-4522-940d-b14184bf2040)
+
+The same window you saw before will then pop up hit run sequence and then your samples are submitted. 
+
+![image](https://github.com/user-attachments/assets/a0ca2443-44d9-4303-8458-57a7a23a4bf4)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
