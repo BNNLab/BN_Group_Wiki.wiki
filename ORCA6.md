@@ -62,7 +62,7 @@ The amount of resources resquested in the `.sh` submission file determines how m
 
 The calculation needs a minumin of `10 GB` of RAM and then `400 MB` of RAM added on for every additional basis set function. It is recommend to request `30 minuets` of CPU time (`3.75 minuets` wallclock time over 8 CPUs) for up to 120 basis set functions. Beyond 120 basis set functions add `142.18 seconds` of CPU time (`17.77 seconds` wallclock time over 8 CPUs) for every additional basis set function to the requested CPU time. Information on all the different basis sets can be found at `https://www.basissetexchange.org/`.
 
-The command `du -sh *` canbe used to check how much disk spcae is being used by each job in the `$SCRATCH` directory. The output will look like this:
+The command `du -sh *` can be used to check how much disk spcae is being used by each job in the `$SCRATCH` directory. This is important as each user has a maxumum storage on the scratch space of `1000 GB`, to many couple cluster calculations can exceed this limit and calculations can fail. The output will look like this:
 ```
 [<USERNAME>@login1[aire] cmsma]$ du -sh *
 50G    32005
