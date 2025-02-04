@@ -64,7 +64,7 @@ The calculation needs a minumin of `10 GB` of RAM and then `400 MB` of RAM added
 
 The command `du -sh *` can be used to check how much disk spcae is being used by each job in the `$SCRATCH` directory. This is important as each user has a maxumum storage on the scratch space of `1000 GB`, to many couple cluster calculations can exceed this limit and calculations can fail. The output will look like this:
 ```
-[<USERNAME>@login1[aire] cmsma]$ du -sh *
+[<USERNAME>@login1[aire] <USERNAME>]$ du -sh *
 50G    32005
 49G    32006
 48G    32007
