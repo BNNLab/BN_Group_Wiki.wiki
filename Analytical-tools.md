@@ -113,7 +113,7 @@ Located in the iPRD side room (B.37d). Mary Bayana (M.E.Bayana@leeds.ac.uk) is i
 
 
 ## Sample Prep
-Samples should be made up to 1 mg/mL-1 in some polar solvent (MeOH is good), make sure no solid remains - we have little filters if needed. ALways make up a blank sample to run first. 
+Samples should be made up to 1 mg/mL in some polar solvent (MeOH is good), make sure no solid remains - we have little filters if needed. ALways make up a blank sample to run first. 
 
 ## Instrument Booking
 The HPLC is booked using Labshake (https://labshake.com/sign-in?next=http%3A%2F%2Flabshake.com%2Fuser%2Fmylab) which you will be added to by mary after you have completed training and RA's. You should book the HPLC but don't be surprised if others don't. 
@@ -127,16 +127,18 @@ Step 2: Check reagent bottles match what the computer says and check that the wa
 ![image](https://github.com/user-attachments/assets/a06bf3ae-b87b-4365-afca-2bae9eb44981)
 
 Step 3: Put your samples in the tray and make note of the positions (Letters left to right numbers front to back (1-10))
+
 ![image](https://github.com/user-attachments/assets/05405d91-c901-4474-83a3-9a3b5290b96e)
 
-Step 4: Make a new file for your data to go in. This PC > OSDISK (C:) > Users > Public > Public Documents > ChemStation > 1 > Data 
+Step 4: Make a new folder for your data to go in. This PC > OSDISK (C:) > Users > Public > Public Documents > ChemStation > 1 > Data 
 
 Make sure to label it with todays date then if you like follow it with reaction number. 
+
 ![image](https://github.com/user-attachments/assets/c7c54416-1a6e-49cb-9b1b-ba14785114da)
 
 
 Step 5: 
-Load a new method: (You are welcome to use mine RNapier_GeneralMethod.M so long as you do not change it. ALternatively make a copy and rename it. This is a pretty standard method that should separate most things. For complicated separations consult Mary. 
+Load a new method: (You are welcome to use mine RNapier_GeneralMethod.M so long as you do not change it. Alternatively make a copy and rename it. This is a pretty standard method that should separate most things. For complicated separations consult Mary. 
 
 ![image](https://github.com/user-attachments/assets/12311a6d-1bf4-4ba4-b54a-34a6bfbc5ace)
 
@@ -163,11 +165,11 @@ Adding your samples next go sequence table:
 
 ![image](https://github.com/user-attachments/assets/1534dd8d-00e3-4b3a-8afb-e900f94f3bbf)
 
-This will pop up, sample location refers to where you put it in the tray and must be entered in this format, Sample Name is obvious, Method Name you will need to select the method you want (you can right click the one at the top and filldown) leave everything else except sample type.:
+This will pop up, sample location refers to where you put it in the tray and must be entered in this format, Sample Name is obvious, Method Name you will need to select the method you want (you can right click the one at the top and filldown) leave everything else except sample type:
 
 ![image](https://github.com/user-attachments/assets/567cd067-38df-4c73-898b-87235d5156a2)
 
-Use the little button at the bottom to add or delete lines:
+Use the little buttons at the bottom to add or delete lines:
 
 ![image](https://github.com/user-attachments/assets/40578b28-59cd-4b7c-a5b6-0c178dd4bf29)
 
@@ -181,20 +183,13 @@ Once you're done hit run in the bottom right corner and you're done. But make su
 To get your results you will need a memory stick, just drag the data file you created across.
 
 You will need to download OPENChrom: https://www.openchrom.net/. (You may need to overcome uni IT). 
-ONce downloaded it should open and look like this: 
+Once downloaded it should open up and look like this: 
 
 ![image](https://github.com/user-attachments/assets/be90a68a-5ece-42eb-9238-c3101146f672)
 
-Click data analysis. 
+Click data analysis. Open your file by locating either in Drives if its on your memory stick or Home if you've moved it across on to your computer, located the file and double click on the CSV, and your chromatogram will open up. 
 
 ![image](https://github.com/user-attachments/assets/52ac48e4-9c3b-4766-be8e-59f46e405aba)
-
-Open your file by locating either in Drives if its on your memory stick or Home if you've moved it across on to your computer, located the file and double click on the CSV, and your chromatogram will open up. 
-
-![image](https://github.com/user-attachments/assets/2d2b9986-5cec-4b87-9998-d429bc34d905)
-
-
-
 
 
 
@@ -215,4 +210,4 @@ Open your file by locating either in Drives if its on your memory stick or Home 
 # 4. GCMS 
 
 ## Sample Prep
-Samples should be made up to 1 mg/mL-1 in some polar solvent (MeOH is good) **DO NOT USE WATER**, make sure no solid remains - we have little filters if needed.  
+Samples should be made up to 1 mg/mL in some polar solvent (MeOH is good) **DO NOT USE WATER**, make sure no solid remains - we have little filters if needed.  
