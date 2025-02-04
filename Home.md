@@ -8,6 +8,7 @@ List of important pages:
 * [[Equipment]]
   * [[Analytical tools]]
   * [[Spectroscopic facilities]]
+  * [[Other Equipment]]
   * [[Booking pages]]
   * [[Calibration]]
 * [[IT and software]]
