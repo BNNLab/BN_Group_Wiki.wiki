@@ -79,3 +79,18 @@ The command `du -sh *` can be used to check how much disk spcae is being used by
 # 5. Guidance on use of xTB in ORCA6
 
 # 6. Guidance on use of Nudge Elastic Band method to find TS
+
+```
+!XTB2 NEB-TS Freq
+
+%NEB
+    NImages 8
+    PREOPT TRUE
+    NEB_END_XYZFILE "Product.xyz"
+    NEB_TS_XYZFILE "TS_Guess.xyz"
+END
+
+*xyz {formal_charge} {multiplicity}
+{Reactants_xyz_block}
+*
+```
