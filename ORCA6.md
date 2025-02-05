@@ -81,12 +81,13 @@ The command `du -sh *` can be used to check how much disk spcae is being used by
 # 6. Guidance on use of Nudge Elastic Band method to find TS
 
 ```
-!XTB2 NEB-TS Freq
+!XTB2 NEB-TS Freq PAL8                # Uses 8 CPUs for calculation
 
 %NEB
-    NImages 8
-    PREOPT TRUE
-    NEB_END_XYZFILE "Product.xyz"
+    NImages 8                         # 8 images between the product and reactant
+                                      # images are taken to map reaction coordinate
+    PREOPT TRUE                       # Optimise the products and reactants before NEB-TS calculation
+    NEB_END_XYZFILE "Product.xyz"     # Provide coordinates of the products and the TS guess
     NEB_TS_XYZFILE "TS_Guess.xyz"
 END
 
