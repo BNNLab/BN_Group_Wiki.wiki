@@ -17,10 +17,6 @@ A `.sh` submission file for ORCA6, recommend using python to mass produce these 
 
 module load openmpi
 
-# Ensure OpenMPI uses the allocated SLURM resources
-export OMPI_MCA_btl=self,tcp
-export OMPI_MCA_orte_default_hostfile=$SLURM_JOB_NODELIST
-
 # Create a scratch directory and navigate to it
 SCRATCH_DIR=/scratch/$USER/$SLURM_JOB_ID
 mkdir -p $SCRATCH_DIR
@@ -29,8 +25,7 @@ cd $SCRATCH_DIR
 # Copy input files to the scratch directory
 cp $HOME/{FOLDER_CONTAINING_INPUT_FILE}/{JOB_NAME}.inp $SCRATCH_DIR
 
-# Run ORCA with MPI
-mpirun --bind-to core --map-by slot -np $SLURM_CPUS_PER_TASK $HOME/{FOLDER_CONTAINING_ORCA6}/orca {JOB_NAME}.inp > {JOB_NAME}.out
+$HOME/{FOLDER_CONTAINING_ORCA6}/orca {JOB_NAME}.inp > {JOB_NAME}.out
 
 # Copy results back to permanent storage
 cp {JOB_NAME}.out $HOME/{FOLDER_CONTAINING_INPUT_FILE}/
