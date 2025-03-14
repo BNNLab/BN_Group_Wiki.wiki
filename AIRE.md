@@ -28,17 +28,17 @@ Currently, the best way to access AIRE is by `ssh`, VPN is not needed. To transf
 
 To connect, open the terminal and use the command below:
 
-`ssh <username>@login1.aire.leeds.ac.uk -J <username>@rash.leeds.ac.uk`
+`ssh <username>@aire.leeds.ac.uk -J <username>@rash.leeds.ac.uk`
 
 You will be prompted with DUO authentication, selection option 1, which will push the request to your phone with the DUO app. Approve the request and the terminal will prompt you to enter your password. This needs to be done every time you login. You may want to create an alias for the command to simplify the process.
 
 To upload a file, open the terminal and use the command below:
 
-`scp -oProxyCommand="ssh -W %h:%p <username>@rash.leeds.ac.uk" /location/filename <username>@login1.aire.leeds.ac.uk:/mnt/scratch/<username>/filename`
+`scp -oProxyCommand="ssh -W %h:%p <username>@rash.leeds.ac.uk" /location/filename <username>@aire.leeds.ac.uk:/mnt/scratch/<username>/filename`
 
 To download:
 
-`scp -oProxyCommand="ssh -W %h:%p <username>@rash.leeds.ac.uk" <username>@login1.aire.leeds.ac.uk:/mnt/scratch/<username>/filename /location/filename`
+`scp -oProxyCommand="ssh -W %h:%p <username>@rash.leeds.ac.uk" <username>@aire.leeds.ac.uk:/mnt/scratch/<username>/filename /location/filename`
 
 The authentication is similar to with `ssh`. The variations to download or upload files, folders are already well documented [elsewhere](https://www.geeksforgeeks.org/scp-command-in-linux-with-examples/). The command `get` and `put` after connecting via `scp` seem to work just as well. When uploading and downloading folders or multiple files, it's much simpler to zip them up first and unzip at the destination.
 
@@ -52,7 +52,7 @@ Connecting through MobaXterm is more or less the same process, but with a nice g
 
 ![Step 1 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step1.png)
 
-* Step 2: Use `login1.aire.leeds.ac.uk` as the host and specify your username.
+* Step 2: Use `aire.leeds.ac.uk` as the host and specify your username.
 
 ![Step 2 with MobaXterm](https://github.com/BNNLab/BN_Group_Wiki/blob/main/aire_moba_step2.png)
 
