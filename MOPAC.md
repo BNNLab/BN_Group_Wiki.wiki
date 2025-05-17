@@ -1,4 +1,4 @@
-The executable for MOPAC (open source) can be downloaded from:
+The executable for MOPAC (open source) can be downloaded from: http://openmopac.net/Download_MOPAC_Executable_Step2.html
 
 For running MOPAC on [[AIRE]], you should download the Linux version without graphic interface at http://openmopac.net/mopac-23.1.2-linux.tar.gz
 
