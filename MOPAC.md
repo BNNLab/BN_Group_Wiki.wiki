@@ -16,3 +16,9 @@ You may need to rename the new folder to 'mopac23'. After that, you should have 
 
 Now you can call MOPAC with ~\software\mopac23\bin\mopac. The way to submit the job will be to use a .mop input file and a .sh file. The content of an example .sh file is below:
 
+```#!/bin/bash
+#SBATCH -t 48:00:00
+
+~/software/mopac23/bin/mopac MNDO_methylcyclohexane.mop > MNDO_methylcyclohexane.out```
+
+Once the .sh and .mop files are uploaded to the same folder. The job can be submitted with `sbatch` command as usual.
