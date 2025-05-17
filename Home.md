@@ -31,3 +31,4 @@ List of important pages:
   * [[PyScf]]
   * [[GPU4PyScf]]
   * [[ORCA6]]
+  * [[MOPAC]]
