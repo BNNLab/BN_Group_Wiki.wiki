@@ -19,6 +19,7 @@ Now you can call MOPAC with ~\software\mopac23\bin\mopac. The way to submit the 
 ```#!/bin/bash
 #SBATCH -t 48:00:00
 
-~/software/mopac23/bin/mopac MNDO_methylcyclohexane.mop > MNDO_methylcyclohexane.out```
+~/software/mopac23/bin/mopac MNDO_methylcyclohexane.mop > MNDO_methylcyclohexane.out
+```
 
 Once the .sh and .mop files are uploaded to the same folder. The job can be submitted with `sbatch` command as usual.
