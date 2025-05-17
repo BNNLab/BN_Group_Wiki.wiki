@@ -10,4 +10,9 @@ You can unpack the file with
 
 `tar -xzvf mopac-23.1.2-linux.tar.gz`
 
-You may need to rename the new folder to 'mopac23'. After that, you should have access to ~\software\mopac23
+You may need to rename the new folder to 'mopac23'. After that, you should have access to ~\software\mopac23. Navigate to ~\software\mopac23\bin and you should find a file there under the name 'mopac'. To make it executable, use the command:
+
+`chmod +x mopac`
+
+Now you can call MOPAC with ~\software\mopac23\bin\mopac. The way to submit the job will be to use a .mop input file and a .sh file. The content of an example .sh file is below:
+
