@@ -24,3 +24,5 @@ Now you can call MOPAC with ~\software\mopac23\bin\mopac. The way to submit the 
 ```
 
 Once the .sh and .mop files are uploaded to the same folder. The job can be submitted with `sbatch` command as usual.
+
+The output of the MOPAC calculations are stored in .out (general output) and .aux (thermodynamics and electronics output) files.
