@@ -60,6 +60,10 @@ Mettler_Toledo InLAb pH electrodes Operating Instructions:
 [Manual_InLab_xerolyt_30256222_2015-12.pdf](https://github.com/user-attachments/files/20518628/Manual_InLab_xerolyt_30256222_2015-12.pdf)
 [Manual InLab_73x_74x_51710642C_V01.16.pdf](https://github.com/user-attachments/files/20518655/Manual.InLab_73x_74x_51710642C_V01.16.pdf)
 [pH_Conductivity_Guide_EN_LR.pdf](https://github.com/user-attachments/files/20519424/pH_Conductivity_Guide_EN_LR.pdf)
+[OperatingInstructions_pH Meter.pdf](https://github.com/user-attachments/files/20521673/OperatingInstructions_pH.Meter.pdf)
+Declaration of conformity and test report: 
+[pH conformity and Calib .pdf](https://github.com/user-attachments/files/20521708/pH.conformity.and.Calib.pdf)
+
 
 
 Quality Cert: [pH Qual Cert.pdf](https://github.com/user-attachments/files/20518648/pH.Qual.Cert.pdf)
