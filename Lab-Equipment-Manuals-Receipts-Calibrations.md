@@ -21,7 +21,10 @@ Pulse Meter QC Report: [Magnetic Stirrer QC Report.pdf](https://github.com/user-
 https://docs.kern-sohn.de/marketing-data/02_Product-Group-Catalogues/KERN_Precision-Balances_EN.pdf
 
 ## Fraction Collector
-*Instruction Manual 
+Instruction Manual 
+Catalogue Numbers: [BioFrac things.pdf](https://github.com/user-attachments/files/20518895/BioFrac.things.pdf)
+
+
 ## Balance: Entris Advanced Line BCA Models 
 Original Operating Instructions: [Entris-II-Advanced-Line-BCA-Precision-and-Analytical-Balances.pdf](https://github.com/user-attachments/files/20517280/Entris-II-Advanced-Line-BCA-Precision-and-Analytical-Balances.pdf)
 
@@ -56,6 +59,8 @@ pH Calibration Buffers: [pH Calibrations.pdf](https://github.com/user-attachment
 Mettler_Toledo InLAb pH electrodes Operating Instructions: 
 [Manual_InLab_xerolyt_30256222_2015-12.pdf](https://github.com/user-attachments/files/20518628/Manual_InLab_xerolyt_30256222_2015-12.pdf)
 [Manual InLab_73x_74x_51710642C_V01.16.pdf](https://github.com/user-attachments/files/20518655/Manual.InLab_73x_74x_51710642C_V01.16.pdf)
+[pH_Conductivity_Guide_EN_LR.pdf](https://github.com/user-attachments/files/20519424/pH_Conductivity_Guide_EN_LR.pdf)
+
 
 Quality Cert: [pH Qual Cert.pdf](https://github.com/user-attachments/files/20518648/pH.Qual.Cert.pdf)
 
@@ -77,7 +82,10 @@ Series 7400 Kraftform adjustable torque screwdrivers (0.1-3.0 Nm) Declaration of
 **Vaccuum Unit:**
 ![image](https://github.com/user-attachments/assets/70c81dff-cbed-4c57-b26a-e17170b1849a)
 [Chemistry Pumping Unit series .pdf](https://github.com/user-attachments/files/20518534/Chemistry.Pumping.Unit.series.pdf)
-Chiller: (Basic refrigeration baths 200F 201F 300F 600F 601F 900F 1000F: https://www.julabo.com/en-gb/products/refrigerated-circulators/refrigerated-heating-circulators/corio-cd-200f
+[VacuuBrand_Safety_Instructions_0.pdf](https://github.com/user-attachments/files/20519143/VacuuBrand_Safety_Instructions_0.pdf)
+
+**Chiller: **
+(Basic refrigeration baths 200F 201F 300F 600F 601F 900F 1000F: https://www.julabo.com/en-gb/products/refrigerated-circulators/refrigerated-heating-circulators/corio-cd-200f
 
 
 
