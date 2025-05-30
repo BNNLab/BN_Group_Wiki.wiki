@@ -5,13 +5,17 @@ Documents:
 
 Manual:[BRELEDHS-final.pdf](https://github.com/user-attachments/files/20517008/BRELEDHS-final.pdf)
 
-## Starlab ErgoOne Pipette: 
-Manual: [ErgoOne Manual.pdf](https://github.com/user-attachments/files/20517022/ErgoOne.Manual.pdf)
-Declaration of Conformity: [Pipette Conformity .pdf](https://github.com/user-attachments/files/20517590/Pipette.Conformity.pdf)
+## Pipette: 
+Starlab ErgoOne Manual: [ErgoOne Manual.pdf](https://github.com/user-attachments/files/20517022/ErgoOne.Manual.pdf)
+Starlab ErgoOne Declaration of Conformity: [Pipette Conformity .pdf](https://github.com/user-attachments/files/20517590/Pipette.Conformity.pdf)
+Gilson Pipette Calibrations: [Gilson Calibrations .pdf](https://github.com/user-attachments/files/20517901/Gilson.Calibrations.pdf)
 
 
-## Heidolph Heater/Stirrer Plates 
-Safety Guide: https://heidolph.com/Documents/Operation%20manuals/magnetic%20stirrer/Safety%20Guide%20Magnetr%C3%BChrer.pdf
+
+## Heater/Stirrer Plates 
+Heidolph Heater/Stirrer Plates  Safety Guide: https://heidolph.com/Documents/Operation%20manuals/magnetic%20stirrer/Safety%20Guide%20Magnetr%C3%BChrer.pdf
+Pulse Meter QC Report: [Magnetic Stirrer QC Report.pdf](https://github.com/user-attachments/files/20518034/Magnetic.Stirrer.QC.Report.pdf)
+
 
 ## Kern & Sohn GmbH Precision Balances 
 https://docs.kern-sohn.de/marketing-data/02_Product-Group-Catalogues/KERN_Precision-Balances_EN.pdf
@@ -29,9 +33,19 @@ User Manual:
 ![image](https://github.com/user-attachments/assets/633ad8bb-a06c-4721-a492-7121ce56207a)
 ![image](https://github.com/user-attachments/assets/22ecc4f4-4239-4c0f-aff9-16a797c21f9a)
 ![image](https://github.com
+[OT-2 Safety and Regulatory Compliance Information.pdf](https://github.com/user-attachments/files/20517920/OT-2.Safety.and.Regulatory.Compliance.Information.pdf)
+[OT-2 Quick Start Guide.pdf](https://github.com/user-attachments/files/20517958/OT-2.Quick.Start.Guide.pdf)
+User manual too big to upload can find at bottom of webpage: https://opentrons.com/robots/ot-2
 
-Commercial Invoice: [Opentron Commercial Invoice.pdf](https://github.com/user-attachments/files/20517807/Opentron.Commercial.Invoice.pdf)
+
+Commercial Invoices:
+[Opentron Commercial Invoice.pdf](https://github.com/user-attachments/files/20517807/Opentron.Commercial.Invoice.pdf)
 /user-attachments/assets/fc1c0a9c-62db-4ffd-8ab3-ce7962d78af3)
+[Opentron Com Inv 2.pdf](https://github.com/user-attachments/files/20518001/Opentron.Com.Inv.2.pdf)
+
+
+Not sure pipette Docu: [Opentron Pipette Docu.pdf](https://github.com/user-attachments/files/20517841/Opentron.Pipette.Docu.pdf)
+
 
 Certificates of Accreditation:
 [Opentron Certificate of Accreditation 1.pdf](https://github.com/user-attachments/files/20517642/Opentron.Certificate.of.Accreditation.1.pdf)
@@ -44,7 +58,12 @@ Certificates of Accreditation:
 [Metrohm Autolab.pdf](https://github.com/user-attachments/files/20517503/Metrohm.Autolab.pdf)
 
 
-## RS PRO RS-D3305P Power Supply 
-Calibration Certificate: [Power Supply Calib Doc.pdf](https://github.com/user-attachments/files/20517756/Power.Supply.Calib.Doc.pdf)
+## Electrochem Stuff:
+RS PRO RS-D3305P Power Supply Calibration Certificate: [Power Supply Calib Doc.pdf](https://github.com/user-attachments/files/20517756/Power.Supply.Calib.Doc.pdf)
+
+Other: 
+Series 7400 Kraftform adjustable torque screwdrivers (0.1-3.0 Nm) Declaration of Conformance: 
+[Torque Screwdriver.pdf](https://github.com/user-attachments/files/20518092/Torque.Screwdriver.pdf)
+
 
 
