@@ -53,6 +53,12 @@ Certificates of Accreditation:
 
 pH Meter Stuff:
 pH Calibration Buffers: [pH Calibrations.pdf](https://github.com/user-attachments/files/20518594/pH.Calibrations.pdf)
+Mettler_Toledo InLAb pH electrodes Operating Instructions: 
+[Manual_InLab_xerolyt_30256222_2015-12.pdf](https://github.com/user-attachments/files/20518628/Manual_InLab_xerolyt_30256222_2015-12.pdf)
+[Manual InLab_73x_74x_51710642C_V01.16.pdf](https://github.com/user-attachments/files/20518655/Manual.InLab_73x_74x_51710642C_V01.16.pdf)
+
+Quality Cert: [pH Qual Cert.pdf](https://github.com/user-attachments/files/20518648/pH.Qual.Cert.pdf)
+
 
 
 
@@ -67,9 +73,11 @@ Other:
 Series 7400 Kraftform adjustable torque screwdrivers (0.1-3.0 Nm) Declaration of Conformance: 
 [Torque Screwdriver.pdf](https://github.com/user-attachments/files/20518092/Torque.Screwdriver.pdf)
 
-## Vaccuum Unit 
+## Rotary Evap Stuff
+**Vaccuum Unit:**
 ![image](https://github.com/user-attachments/assets/70c81dff-cbed-4c57-b26a-e17170b1849a)
 [Chemistry Pumping Unit series .pdf](https://github.com/user-attachments/files/20518534/Chemistry.Pumping.Unit.series.pdf)
+Chiller: (Basic refrigeration baths 200F 201F 300F 600F 601F 900F 1000F: https://www.julabo.com/en-gb/products/refrigerated-circulators/refrigerated-heating-circulators/corio-cd-200f
 
 
 
