@@ -2,10 +2,13 @@ Manuals for equipment in BN group
 ## Thermo Scientific™ RT Basic Series Magnetic Stirrers
 Catalog Number: 88880007
 Documents: 
+
 Manual:[BRELEDHS-final.pdf](https://github.com/user-attachments/files/20517008/BRELEDHS-final.pdf)
 
 ## Starlab ErgoOne Pipette: 
 Manual: [ErgoOne Manual.pdf](https://github.com/user-attachments/files/20517022/ErgoOne.Manual.pdf)
+Declaration of Conformity: [Pipette Conformity .pdf](https://github.com/user-attachments/files/20517590/Pipette.Conformity.pdf)
+
 
 ## Heidolph Heater/Stirrer Plates 
 Safety Guide: https://heidolph.com/Documents/Operation%20manuals/magnetic%20stirrer/Safety%20Guide%20Magnetr%C3%BChrer.pdf
@@ -25,13 +28,23 @@ User Manual:
 ## Opentron 
 ![image](https://github.com/user-attachments/assets/633ad8bb-a06c-4721-a492-7121ce56207a)
 ![image](https://github.com/user-attachments/assets/22ecc4f4-4239-4c0f-aff9-16a797c21f9a)
-![image](https://github.com/user-attachments/assets/fc1c0a9c-62db-4ffd-8ab3-ce7962d78af3)
+![image](https://github.com
+
+Commercial Invoice: [Opentron Commercial Invoice.pdf](https://github.com/user-attachments/files/20517807/Opentron.Commercial.Invoice.pdf)
+/user-attachments/assets/fc1c0a9c-62db-4ffd-8ab3-ce7962d78af3)
+
+Certificates of Accreditation:
+[Opentron Certificate of Accreditation 1.pdf](https://github.com/user-attachments/files/20517642/Opentron.Certificate.of.Accreditation.1.pdf)
+[Opentron Certificate of Accreditation 2 .pdf](https://github.com/user-attachments/files/20517643/Opentron.Certificate.of.Accreditation.2.pdf)
+
+
 
 ## Autolab PGSTAT204
 ![image](https://github.com/user-attachments/assets/623d3bd1-f49e-4b75-8d9e-e6ce2d7eafd7)
 [Metrohm Autolab.pdf](https://github.com/user-attachments/files/20517503/Metrohm.Autolab.pdf)
 
 
-
+## RS PRO RS-D3305P Power Supply 
+Calibration Certificate: [Power Supply Calib Doc.pdf](https://github.com/user-attachments/files/20517756/Power.Supply.Calib.Doc.pdf)
 
 
