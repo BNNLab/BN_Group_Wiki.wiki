@@ -59,14 +59,23 @@ pH Calibration Buffers: [pH Calibrations.pdf](https://github.com/user-attachment
 Mettler_Toledo InLAb pH electrodes Operating Instructions: 
 [Manual_InLab_xerolyt_30256222_2015-12.pdf](https://github.com/user-attachments/files/20518628/Manual_InLab_xerolyt_30256222_2015-12.pdf)
 [Manual InLab_73x_74x_51710642C_V01.16.pdf](https://github.com/user-attachments/files/20518655/Manual.InLab_73x_74x_51710642C_V01.16.pdf)
+
+Helpful Guides:
 [pH_Conductivity_Guide_EN_LR.pdf](https://github.com/user-attachments/files/20519424/pH_Conductivity_Guide_EN_LR.pdf)
-[OperatingInstructions_pH Meter.pdf](https://github.com/user-attachments/files/20521673/OperatingInstructions_pH.Meter.pdf)
+[OperatingInstructions_pH Meter.pdf](
+[A guide to pH measurement .pdf](https://github.com/user-attachments/files/20521758/A.guide.to.pH.measurement.pdf)
+https://github.com/user-attachments/files/20521673/OperatingInstructions_pH.Meter.pdf)
+
 Declaration of conformity and test report: 
 [pH conformity and Calib .pdf](https://github.com/user-attachments/files/20521708/pH.conformity.and.Calib.pdf)
 
-
+Qual control:
+[pH qual Control.pdf](https://github.com/user-attachments/files/20521926/pH.qual.Control.pdf)
 
 Quality Cert: [pH Qual Cert.pdf](https://github.com/user-attachments/files/20518648/pH.Qual.Cert.pdf)
+
+## Smart Evaporator 
+[Smart-Evaporator-C1_Manual.pdf](https://github.com/user-attachments/files/20521975/Smart-Evaporator-C1_Manual.pdf)
 
 
 
@@ -87,13 +96,31 @@ Series 7400 Kraftform adjustable torque screwdrivers (0.1-3.0 Nm) Declaration of
 ![image](https://github.com/user-attachments/assets/70c81dff-cbed-4c57-b26a-e17170b1849a)
 [Chemistry Pumping Unit series .pdf](https://github.com/user-attachments/files/20518534/Chemistry.Pumping.Unit.series.pdf)
 [VacuuBrand_Safety_Instructions_0.pdf](https://github.com/user-attachments/files/20519143/VacuuBrand_Safety_Instructions_0.pdf)
+Diaphgragm Pump:[Chemistry_diaphragm_pumps_brochure_EN.pdf](https://github.com/user-attachments/files/20522015/Chemistry_diaphragm_pumps_brochure_EN.pdf)
 
-**Chiller: **
+
+**Chiller:**
 (Basic refrigeration baths 200F 201F 300F 600F 601F 900F 1000F: https://www.julabo.com/en-gb/products/refrigerated-circulators/refrigerated-heating-circulators/corio-cd-200f
 
-
+**Vacuum Controller**
+https://shop.vacuubrand.com/en/vacuum-controller-vacuu-select-20700000.html#downloads
 
 
 PC 3001 Vario Select
 
+##Spectrophotometer:
+
+Users Guide: [Spectrophotometer Users guide.pdf](https://github.com/user-attachments/files/20522085/Spectrophotometer.Users.guide.pdf)
+
+Software status Bulletin: 
+[WinIV software troublshooting .pdf](https://github.com/user-attachments/files/20522293/WinIV.software.troublshooting.pdf)
+
+
+
+
+Other: 
+Series 7400 Kraftform adjustable torque screwdrivers (0.1-3.0 Nm) Declaration of Conformance: 
+[Torque Screwdriver.pdf](https://github.com/user-attachments/files/20518092/Torque.Screwdriver.pdf)
+SIMDOS 02 Diaphragm Metering Pump: 
+[Diaphragm Pump .pdf](https://github.com/user-attachments/files/20521871/Diaphragm.Pump.pdf)
 
