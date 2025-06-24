@@ -3,18 +3,23 @@
 ## Thermo Scientific™ RT Basic Series Magnetic Stirrers
 
 Catalog Number: 88880007
+
 Manual:[BRELEDHS-final.pdf](https://github.com/user-attachments/files/20517008/BRELEDHS-final.pdf)
 
 ## Pipette: 
 
 Starlab ErgoOne Manual: [ErgoOne Manual.pdf](https://github.com/user-attachments/files/20517022/ErgoOne.Manual.pdf)
+
 Starlab ErgoOne Declaration of Conformity: [Pipette Conformity .pdf](https://github.com/user-attachments/files/20517590/Pipette.Conformity.pdf)
+
 Gilson Pipette Calibrations: [Gilson Calibrations .pdf](https://github.com/user-attachments/files/20517901/Gilson.Calibrations.pdf)
 
 ## Heater/Stirrer Plates 
 
 Heidolph Heater/Stirrer Plates  
+
 Safety Guide: https://heidolph.com/Documents/Operation%20manuals/magnetic%20stirrer/Safety%20Guide%20Magnetr%C3%BChrer.pdf
+
 Pulse Meter QC Report: [Magnetic Stirrer QC Report.pdf](https://github.com/user-attachments/files/20518034/Magnetic.Stirrer.QC.Report.pdf)
 
 ## Kern & Sohn GmbH Precision Balances 
@@ -24,6 +29,7 @@ https://docs.kern-sohn.de/marketing-data/02_Product-Group-Catalogues/KERN_Precis
 ## Fraction Collector
 
 Instruction Manual: [BioFrac Collector User GUide.pdf](https://github.com/user-attachments/files/20523132/BioFrac.Collector.User.GUide.pdf)
+
 Catalogue Numbers: [BioFrac things.pdf](https://github.com/user-attachments/files/20518895/BioFrac.things.pdf)
 
 ## Balance: Entris Advanced Line BCA Models 
@@ -39,19 +45,25 @@ User Manual: [milligat Pump .pdf](https://github.com/user-attachments/files/2051
 ![image](https://github.com/user-attachments/assets/633ad8bb-a06c-4721-a492-7121ce56207a)
 ![image](https://github.com/user-attachments/assets/22ecc4f4-4239-4c0f-aff9-16a797c21f9a)
 ![image](https://github.com
+
 [OT-2 Safety and Regulatory Compliance Information.pdf](https://github.com/user-attachments/files/20517920/OT-2.Safety.and.Regulatory.Compliance.Information.pdf)
+
 [OT-2 Quick Start Guide.pdf](https://github.com/user-attachments/files/20517958/OT-2.Quick.Start.Guide.pdf)
 User manual too big to upload can find at bottom of webpage: https://opentrons.com/robots/ot-2
 
 Commercial Invoices:
+
 [Opentron Commercial Invoice.pdf](https://github.com/user-attachments/files/20517807/Opentron.Commercial.Invoice.pdf)
 /user-attachments/assets/fc1c0a9c-62db-4ffd-8ab3-ce7962d78af3)
+
 [Opentron Com Inv 2.pdf](https://github.com/user-attachments/files/20518001/Opentron.Com.Inv.2.pdf)
 
 Not sure pipette Docu: [Opentron Pipette Docu.pdf](https://github.com/user-attachments/files/20517841/Opentron.Pipette.Docu.pdf)
 
 Certificates of Accreditation:
+
 [Opentron Certificate of Accreditation 1.pdf](https://github.com/user-attachments/files/20517642/Opentron.Certificate.of.Accreditation.1.pdf)
+
 [Opentron Certificate of Accreditation 2 .pdf](https://github.com/user-attachments/files/20517643/Opentron.Certificate.of.Accreditation.2.pdf)
 
 ## pH Meter Stuff:
@@ -59,19 +71,25 @@ Certificates of Accreditation:
 pH Calibration Buffers: [pH Calibrations.pdf](https://github.com/user-attachments/files/20518594/pH.Calibrations.pdf)
 
 Mettler_Toledo InLAb pH electrodes Operating Instructions: 
+
 [Manual_InLab_xerolyt_30256222_2015-12.pdf](https://github.com/user-attachments/files/20518628/Manual_InLab_xerolyt_30256222_2015-12.pdf)
+
 [Manual InLab_73x_74x_51710642C_V01.16.pdf](https://github.com/user-attachments/files/20518655/Manual.InLab_73x_74x_51710642C_V01.16.pdf)
 
 Helpful Guides:
 [pH_Conductivity_Guide_EN_LR.pdf](https://github.com/user-attachments/files/20519424/pH_Conductivity_Guide_EN_LR.pdf)
+
 [OperatingInstructions_pH Meter.pdf](
+
 [A guide to pH measurement .pdf](https://github.com/user-attachments/files/20521758/A.guide.to.pH.measurement.pdf)
+
 https://github.com/user-attachments/files/20521673/OperatingInstructions_pH.Meter.pdf)
 
 Declaration of conformity and test report: 
 [pH conformity and Calib .pdf](https://github.com/user-attachments/files/20521708/pH.conformity.and.Calib.pdf)
 
 Qual control:
+
 [pH qual Control.pdf](https://github.com/user-attachments/files/20521926/pH.qual.Control.pdf)
 
 Quality Cert: [pH Qual Cert.pdf](https://github.com/user-attachments/files/20518648/pH.Qual.Cert.pdf)
@@ -137,7 +155,8 @@ Pro Elec Plug-In Timer
 [Pro Elec Plug-In Timer Manual.pdf](https://github.com/user-attachments/files/20882036/Pro.Elec.Plug-In.Timer.Manual.pdf)
 
 > Attention:
-> 1: Before programming the timer the 1st time (new from out of box) it must have enough charge in the battery. It must be plugged into the power for
-> at least 1 hour. 
+>
+> 1: Before programming the timer the 1st time (new from out of box) it must have enough charge in the battery. It must be plugged into the power for at least 1 hour. 
+>
 > 2: Once the battery has enough charge the user MUST carry a master re set as described in the original user manual.
  
