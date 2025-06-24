@@ -135,3 +135,9 @@ RS Pro Digital Daily/Weekly Timer Socket
 Pro Elec Plug-In Timer
 [Pro Elec Plug-In Timer Datasheet.pdf](https://github.com/user-attachments/files/20882037/Pro.Elec.Plug-In.Timer.Datasheet.pdf)
 [Pro Elec Plug-In Timer Manual.pdf](https://github.com/user-attachments/files/20882036/Pro.Elec.Plug-In.Timer.Manual.pdf)
+
+> Attention:
+> 1: Before programming the timer the 1st time (new from out of box) it must have enough charge in the battery. It must be plugged into the power for
+> at least 1 hour. 
+> 2: Once the battery has enough charge the user MUST carry a master re set as described in the original user manual.
+ 
