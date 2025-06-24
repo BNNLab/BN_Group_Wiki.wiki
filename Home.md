@@ -11,6 +11,7 @@ List of important pages:
   * [[Other Equipment]]
   * [[Booking pages]]
   * [[Calibration]]
+  * [[Lab Equipment Manuals Receipts Calibrations]]
 * [[IT and software]]
   * [[Thesis and report writing]]
     * [[Installing texlive]]
