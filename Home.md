@@ -33,3 +33,4 @@ List of important pages:
   * [[GPU4PyScf]]
   * [[ORCA6]]
   * [[MOPAC]]
+  * [[NBO analysis]]
